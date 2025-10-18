@@ -1,0 +1,6 @@
+.expo/
+node_modules/
+dist/
+*.log
+/.vscode/
+/*.tgznode_modules

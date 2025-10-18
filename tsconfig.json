@@ -1,0 +1,14 @@
+{ "extends": "expo/tsconfig.base", 
+"compilerOptions": 
+{   "target": "ES2021", 
+    "module": "nodenext", 
+    "jsx": "react-jsx", 
+    "strict": true, 
+    "moduleResolution": "nodenext", 
+    "esModuleInterop": true, 
+    "skipLibCheck": true, 
+    "forceConsistentCasingInFileNames": true, 
+    "resolveJsonModule": true, 
+    "noEmit": true }, 
+    "include": ["src", "App.tsx", "app.json"] 
+}
