@@ -19,7 +19,6 @@ import LandingPage from "../components/LandingPage";
 import ResourcesScreen from "./screens/Resources";
 import AppointmentsScreen from "./screens/Appointments";
 import SettingsScreen from "./screens/Settings";
-import PrivacyScreen from "./screens/Privacy";
 
 // Stack & Tab types
 type RootStackParamList = {
@@ -171,7 +170,6 @@ export default function AppRoot() {
         <AnyStack.Navigator screenOptions={{ headerShown: false }}>
           <AnyStack.Screen name="Welcome" component={WelcomeScreen} />
           <AnyStack.Screen name="SignUp" component={SignUpScreen} />
-          <AnyStack.Screen name="Privacy" component={PrivacyScreen} />
           <AnyStack.Screen name="AppTabs" component={AppTabs} />
         </AnyStack.Navigator>
       </NavigationContainer>
