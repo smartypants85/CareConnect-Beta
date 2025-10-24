@@ -1,5 +1,6 @@
 import React from 'react'
 import { View, Text, ScrollView, StyleSheet } from 'react-native'
+import themeFile from '../theme'
 
 export default function Directory({ items }: { items: any[] }) {
     if (!items || items.length === 0) return <View style={styles.empty}><Text>No results found</Text></View>
@@ -27,12 +28,12 @@ export default function Directory({ items }: { items: any[] }) {
 }
 
 const styles = StyleSheet.create({
-    empty: { marginTop: 12, padding: 12, backgroundColor: '#fff', borderRadius: 6 },
+    empty: { marginTop: 12, padding: 12, backgroundColor: themeFile.colors.white, borderRadius: 6 },
     container: { marginTop: 12 },
-    count: { marginBottom: 8, color: '#6B7280' },
-    card: { padding: 12, backgroundColor: '#fff', borderRadius: 8, marginBottom: 8 },
+    count: { marginBottom: 8, color: themeFile.colors.muted },
+    card: { padding: 12, backgroundColor: themeFile.colors.white, borderRadius: 8, marginBottom: 8 },
     cardRow: { flexDirection: 'row', alignItems: 'center' },
     name: { fontWeight: '600' },
-    meta: { color: '#6B7280', marginTop: 4 },
+    meta: { color: themeFile.colors.muted, marginTop: 4 },
     phone: { fontSize: 14 }
 })

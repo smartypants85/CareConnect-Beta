@@ -1,5 +1,6 @@
 import React from 'react'
 import { Modal as RNModal, View, Text, TouchableOpacity, StyleSheet } from 'react-native'
+import themeFile from '../theme'
 
 export default function Modal({ title, children, onClose }: { title?: string; children?: React.ReactNode; onClose: () => void }) {
     return (
@@ -19,7 +20,7 @@ export default function Modal({ title, children, onClose }: { title?: string; ch
 
 const styles = StyleSheet.create({
     backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.4)', justifyContent: 'center', alignItems: 'center' },
-    sheet: { backgroundColor: '#fff', borderRadius: 8, padding: 16, width: '90%', maxWidth: 420 },
+    sheet: { backgroundColor: themeFile.colors.white, borderRadius: 8, padding: 16, width: '90%', maxWidth: 420 },
     header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 },
     title: { fontWeight: '600' }
 })

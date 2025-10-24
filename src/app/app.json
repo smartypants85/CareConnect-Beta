@@ -1,16 +1,21 @@
 {
-    "expo": {
-        "entryPoint": "./index.tsx",
-        "ios": {
-            "infoPlist": {
-                "NSLocationWhenInUseUsageDescription": "Care Connect uses your location to find nearby providers."
-            }
-        },
-        "android": {
-            "permissions": [
-                "ACCESS_FINE_LOCATION",
-                "ACCESS_COARSE_LOCATION"
-            ]
-        }
+  "expo": {
+    "name": "CareConnect",
+    "slug": "careconnect",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "bundleIdentifier": "com.yourname.careconnect",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Care Connect uses your location to find nearby providers."
+      }
+    },
+    "android": {
+      "package": "com.yourname.careconnect",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
     }
+  }
 }
