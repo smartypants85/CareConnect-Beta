@@ -1,16 +1,13 @@
 import React, { useState } from "react";
-import { View, Text, TextInput, TouchableOpacity, StyleSheet, Alert, Platform, Modal, Pressable } from "react-native";
+import { View, Text, TextInput, TouchableOpacity, StyleSheet, Platform, Modal, Pressable } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import * as SecureStore from "expo-secure-store";
+import { api, errorKey } from "../../api/client";
+import { startSession } from "../../api/session";
+import { showAlert } from "../../utils/alert";
+import type { RootStackParamList } from "../navigation";
 import { useTranslation } from "react-i18next";
 import themeFile from "../../theme";
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
-
-type RootStackParamList = {
-  Welcome: undefined;
-  SignUp: undefined;
-  AppTabs: undefined;
-};
 
 type Props = NativeStackScreenProps<RootStackParamList, "SignUp">;
 
@@ -24,6 +21,7 @@ export default function SignUpPage({ navigation }: Props) {
 
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const [busy, setBusy] = useState(false);
   const [selectedLanguage, setSelectedLanguage] = useState(i18n.language);
 
   const languages = [
@@ -73,23 +71,18 @@ export default function SignUpPage({ navigation }: Props) {
 
   const handleCreateAccount = async () => {
     if (!username || !password) {
-      Alert.alert(t("error"), t("enterUsernamePassword"));
+      showAlert(t("error"), t("enterUsernamePassword"));
       return;
     }
 
+    setBusy(true);
     try {
-      // Save non-sensitive profile in AsyncStorage and password in secure store
-      const user = { username, language: selectedLanguage };
-      await AsyncStorage.setItem("user", JSON.stringify(user));
-      await SecureStore.setItemAsync("userPassword", password);
-      await AsyncStorage.setItem("userToken", "loggedIn");
-
-      navigation.reset({
-        index: 0,
-        routes: [{ name: "AppTabs" }],
-      });
-    } catch (error) {
-      Alert.alert(t("error"), t("signupFailed"));
+      await startSession(await api.signup(username, password, selectedLanguage));
+      navigation.reset({ index: 0, routes: [{ name: "AppTabs" }] });
+    } catch (err) {
+      showAlert(t("error"), t(errorKey(err, "signupFailed")));
+    } finally {
+      setBusy(false);
     }
   };
 
@@ -99,7 +92,6 @@ export default function SignUpPage({ navigation }: Props) {
       <Text style={styles.subtitle}>
         {t("signupIntro") || "Create your account and choose your preferred language to get started."}
       </Text>
-      {username ? <Text style={{ color: themeFile.colors.muted, marginBottom: 8 }}>{t('lastSignedIn') || `Last signed in as: ${username}`}</Text> : null}
 
       {/* Trigger button for custom picker modal */}
       <TouchableOpacity style={[styles.pickerContainer, { height: 56 }]} onPress={openPicker}>
@@ -127,6 +119,8 @@ export default function SignUpPage({ navigation }: Props) {
 
       <TextInput
         placeholder={t("username") || "Username"}
+        autoCapitalize="none"
+        autoCorrect={false}
         placeholderTextColor={themeFile.colors.placeholder}
         style={styles.input}
         value={username}
@@ -141,11 +135,11 @@ export default function SignUpPage({ navigation }: Props) {
         onChangeText={setPassword}
       />
 
-      <TouchableOpacity style={styles.createButton} onPress={handleCreateAccount}>
+      <TouchableOpacity style={styles.createButton} onPress={handleCreateAccount} disabled={busy}>
         <Text style={styles.createText}>{t("createAccount") || "Create Account"}</Text>
       </TouchableOpacity>
 
-      <TouchableOpacity onPress={() => navigation.goBack()}>
+      <TouchableOpacity onPress={() => (navigation.canGoBack() ? navigation.goBack() : navigation.replace("Welcome"))}>
         <Text style={styles.backText}>{t("backToLogin") || "Back to Log In"}</Text>
       </TouchableOpacity>
     </View>

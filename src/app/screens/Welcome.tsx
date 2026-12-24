@@ -5,19 +5,15 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  Alert,
 } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import * as SecureStore from "expo-secure-store";
+import { api, errorKey } from "../../api/client";
+import { startSession } from "../../api/session";
+import { showAlert } from "../../utils/alert";
+import type { RootStackParamList } from "../navigation";
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useTranslation } from "react-i18next";
 import themeFile from "../../theme";
-
-type RootStackParamList = {
-  Welcome: undefined;
-  SignUp: undefined;
-  AppTabs: undefined;
-};
 
 type Props = NativeStackScreenProps<RootStackParamList, "Welcome">;
 
@@ -25,6 +21,8 @@ export default function WelcomeScreen({ navigation }: Props) {
   const { t, i18n } = useTranslation(); // i18n hook
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const [savedUsername, setSavedUsername] = useState("");
+  const [busy, setBusy] = useState(false);
   useEffect(() => {
     (async () => {
       const token = await AsyncStorage.getItem("userToken");
@@ -56,7 +54,10 @@ export default function WelcomeScreen({ navigation }: Props) {
         const userJson = await AsyncStorage.getItem("user");
         if (userJson) {
           const user = JSON.parse(userJson);
-          if (user && user.username) setUsername(user.username);
+          if (user && user.username) {
+            setUsername(user.username);
+            setSavedUsername(user.username);
+          }
         }
       } catch (err) {
         console.warn("Could not load saved username", err);
@@ -66,45 +67,35 @@ export default function WelcomeScreen({ navigation }: Props) {
 
   const handleLogin = async () => {
     if (!username || !password) {
-      Alert.alert(t("error") || "Error", t("enterUsernamePassword") || "Please enter both username and password.");
+      showAlert(t("error") || "Error", t("enterUsernamePassword") || "Please enter both username and password.");
       return;
     }
 
+    setBusy(true);
     try {
-      const userJson = await AsyncStorage.getItem("user");
-      if (!userJson) {
-        Alert.alert(t("error") || "Error", t("loginFailedNoUser") || "No account found. Please sign up first.");
-        return;
-      }
-
-      const user = JSON.parse(userJson);
-      const storedPassword = await SecureStore.getItemAsync("userPassword");
-
-      if (user.username === username && storedPassword === password) {
-        await AsyncStorage.setItem("userToken", "loggedIn");
-        if (user.language) {
-          i18n.changeLanguage(user.language);
-        }
-        navigation.reset({ index: 0, routes: [{ name: "AppTabs" }] });
-      } else {
-        Alert.alert(t("error") || "Error", t("loginFailed") || "Invalid username or password.");
-      }
+      const session = await api.login(username, password);
+      await startSession(session);
+      i18n.changeLanguage(session.user.language);
+      navigation.reset({ index: 0, routes: [{ name: "AppTabs" }] });
     } catch (err) {
-      console.error(err);
-      Alert.alert(t("error") || "Error", t("loginFailed") || "Login failed. Try again.");
+      showAlert(t("error"), t(errorKey(err, "loginFailed")));
+    } finally {
+      setBusy(false);
     }
   };
 
   return (
     <View style={styles.container}>
       <Text style={styles.title}>{t("welcomeTitle") || "Welcome to Care Connect!"}</Text>
-      {username ? <Text style={styles.smallHint}>{t('lastSignedIn') || `Last signed in as: ${username}`}</Text> : null}
+      {savedUsername ? <Text style={styles.smallHint}>{t('lastSignedIn', { username: savedUsername })}</Text> : null}
       <Text style={styles.subtitle}>
         {t("welcomeIntro") || "Find healthcare providers who understand you. Care Connect helps you find equitable, affordable care."}
       </Text>
 
       <TextInput
         placeholder={t("username") || "Username"}
+        autoCapitalize="none"
+        autoCorrect={false}
         placeholderTextColor={themeFile.colors.mid}
         style={styles.input}
         value={username}
@@ -119,7 +110,7 @@ export default function WelcomeScreen({ navigation }: Props) {
         onChangeText={setPassword}
       />
 
-      <TouchableOpacity style={styles.loginButton} onPress={handleLogin}>
+      <TouchableOpacity style={styles.loginButton} onPress={handleLogin} disabled={busy}>
         <Text style={styles.loginText}>{t("login") || "Log In"}</Text>
       </TouchableOpacity>
 

@@ -5,12 +5,14 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  Alert,
   Switch,
   ScrollView,
 } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import * as SecureStore from "expo-secure-store";
+import { api, errorKey, User } from "../../api/client";
+import { deleteAccount, saveUser, signOut } from "../../api/session";
+import { showAlert } from "../../utils/alert";
+import { resetTo } from "../navigation";
 import { useTranslation } from "react-i18next";
 import themeFile from "../../theme";
 
@@ -33,23 +35,24 @@ export default function SettingsScreen({ navigation }: SettingsScreenProps) {
   // language dropdown uses default rendering (no programmatic scroll)
 
   React.useEffect(() => {
+    const show = (user: User) => {
+      setUsername(user.username || "");
+      setHealthData(user.healthData || "");
+      if (user.language) {
+        setLanguage(user.language);
+        if (user.language !== i18n.language) i18n.changeLanguage(user.language);
+      }
+    };
     (async () => {
       try {
+        // Show the saved copy straight away, then refresh it from the server.
         const userJson = await AsyncStorage.getItem("user");
-        if (userJson) {
-          const user = JSON.parse(userJson);
-          setUsername(user.username || "");
-          // load password from secure store
-          const stored = await SecureStore.getItemAsync("userPassword");
-          setPassword(stored || "");
-          setHealthData(user.healthData || "");
-          if (user.language) {
-            setLanguage(user.language);
-            i18n.changeLanguage(user.language);
-          }
-        }
+        if (userJson) show(JSON.parse(userJson));
+        const user = await api.getMe();
+        await saveUser(user);
+        show(user);
       } catch (error) {
-        console.error("Failed to load user", error);
+        console.warn("Could not refresh the profile", error);
       }
     })();
   }, []);
@@ -60,51 +63,40 @@ export default function SettingsScreen({ navigation }: SettingsScreenProps) {
 
   const handleSaveProfile = async () => {
     try {
-      const existing = await AsyncStorage.getItem("user");
-      const user = existing ? JSON.parse(existing) : {};
-      user.username = username;
-      user.healthData = healthData;
-      user.language = language;
-      // save only non-sensitive profile data in AsyncStorage
-      await AsyncStorage.setItem("user", JSON.stringify(user));
-      // save password securely
-      if (password) await SecureStore.setItemAsync("userPassword", password);
-      Alert.alert(t("savedTitle") || "✅ Saved", t("savedBody") || "Your profile information was saved successfully!");
+      const user = await api.updateMe({ username, healthData, language, ...(password ? { password } : {}) });
+      await saveUser(user);
+      setPassword("");
+      showAlert(t("savedTitle") || "✅ Saved", t("savedBody") || "Your profile information was saved successfully!");
     } catch (error) {
-      Alert.alert(t("errorTitle") || "Error", t("saveProfileFailed") || "Failed to save profile data.");
+      showAlert(t("errorTitle") || "Error", t(errorKey(error, "saveProfileFailed")));
     }
   };
 
-  const handleLanguageChange = (selectedLang: string) => {
+  const handleLanguageChange = async (selectedLang: string) => {
+    try {
+      // Saved first: changing the language rebuilds the tabs, which reloads this profile.
+      await saveUser(await api.updateMe({ language: selectedLang }));
+      await AsyncStorage.setItem("userLanguage", selectedLang);
+    } catch (err) {
+      showAlert(t("errorTitle") || "Error", t(errorKey(err, "saveProfileFailed")));
+      return;
+    }
     setLanguage(selectedLang);
-    i18n.changeLanguage(selectedLang);
-    (async () => {
-      try {
-        const existing = await AsyncStorage.getItem("user");
-        const user = existing ? JSON.parse(existing) : {};
-        user.language = selectedLang;
-        await AsyncStorage.setItem("user", JSON.stringify(user));
-        await AsyncStorage.setItem("userLanguage", selectedLang);
-      } catch (err) {
-        console.error("Failed to save language", err);
-      }
-    })();
-
-    Alert.alert(t("languageChangedTitle") || "🌐 Language Changed", t("languageChangedBody", { language: selectedLang }) || `App language set to ${selectedLang}`);
+    await i18n.changeLanguage(selectedLang);
+    showAlert(i18n.t("languageChangedTitle"), i18n.t("languageChangedBody", { language: i18n.t(`languageNames.${selectedLang}`) }));
   };
 
   const handleSignOut = async () => {
-    Alert.alert(t("signOutTitle") || "Sign Out", t("signOutBody") || "Are you sure you want to sign out?", [
+    showAlert(t("signOutTitle") || "Sign Out", t("signOutBody") || "Are you sure you want to sign out?", [
       { text: t("cancel") || "Cancel", style: "cancel" },
       {
         text: t("signOut") || "Sign Out",
         onPress: async () => {
           try {
-            // Remove only the auth token on sign-out so the saved username stays.
-            await AsyncStorage.removeItem("userToken");
-            navigation.replace("Welcome");
+            await signOut();
+            resetTo("Welcome");
           } catch (error) {
-            Alert.alert(t("errorTitle") || "Error", t("signOutFailed") || "Could not sign out. Please try again.");
+            showAlert(t("errorTitle") || "Error", t("signOutFailed") || "Could not sign out. Please try again.");
           }
         },
       },
@@ -184,18 +176,17 @@ export default function SettingsScreen({ navigation }: SettingsScreenProps) {
         <View style={styles.dropdown}>
           <TouchableOpacity
             onPress={() => {
-              Alert.alert(t("deleteAccount") || "Delete Account", t("signOutBody") || "Are you sure you want to sign out?", [
+              showAlert(t("deleteAccount") || "Delete Account", t("deleteAccountConfirm"), [
                 { text: t("cancel") || "Cancel", style: "cancel" },
                 {
                   text: t("deleteAccount") || "Delete Account",
                   style: "destructive",
                   onPress: async () => {
                     try {
-                      await AsyncStorage.multiRemove(["user", "userToken", "userLanguage"]);
-                      await SecureStore.deleteItemAsync("userPassword");
-                      navigation.reset({ index: 0, routes: [{ name: "SignUp" }] });
+                      await deleteAccount();
+                      resetTo("SignUp");
                     } catch (err) {
-                      Alert.alert(t("errorTitle") || "Error", t("error") || "Error deleting account.");
+                      showAlert(t("errorTitle") || "Error", t(errorKey(err, "deleteAccountFailed")));
                     }
                   },
                 },

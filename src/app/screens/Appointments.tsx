@@ -6,7 +6,6 @@ import {
   TextInput,
   TouchableOpacity,
   FlatList,
-  Alert,
   KeyboardAvoidingView,
   Platform,
   Keyboard,
@@ -17,18 +16,14 @@ import * as Device from "expo-device";
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useTranslation } from "react-i18next";
 import themeFile from "../../theme";
+import { api, Appointment, errorKey } from "../../api/client";
+import { APPOINTMENTS_CACHE_KEY } from "../../api/session";
+import { showAlert } from "../../utils/alert";
 let DateTimePicker: any = null;
 try {
   DateTimePicker = eval("require")("@react-native-datetimepicker/datetimepicker");
 } catch (e) {
   DateTimePicker = null;
-}
-
-interface Appointment {
-  id: string;
-  provider: string;
-  date: string;
-  time: string;
 }
 
 type MarkedDates = {
@@ -55,27 +50,17 @@ export default function AppointmentsScreen() {
   const [markedDates, setMarkedDates] = useState<MarkedDates>({});
   const flatListRef = useRef<FlatList<Appointment> | null>(null);
   const previewDebounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const STORAGE_KEY = "appointments";
+  const [saving, setSaving] = useState(false);
   const lastMarkedDatesJson = useRef<string | null>(null);
 
   useEffect(() => {
     (async () => {
-      // load saved appointments from AsyncStorage
-      try {
-        const raw = await AsyncStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed: Appointment[] = JSON.parse(raw);
-          setAppointments(parsed);
-          setMarkedDates(buildMarkedDates(parsed));
-        }
-      } catch (e) {
-        // ignore parse errors
-      }
+      await loadAppointments();
 
-      if (Device.isDevice) {
+      if (Platform.OS !== "web" && Device.isDevice) {
         const { status } = await Notifications.requestPermissionsAsync();
         if (status !== "granted") {
-          Alert.alert(
+          showAlert(
             t("permissionRequiredTitle") || "Permission required",
             t("permissionRequiredBody") || "Enable notifications to receive appointment alerts."
           );
@@ -83,6 +68,61 @@ export default function AppointmentsScreen() {
       }
     })();
   }, []);
+
+  // Keeps a copy on the device so the list still opens without a connection.
+  const showAppointments = (list: Appointment[]) => {
+    setAppointments(list);
+    AsyncStorage.setItem(APPOINTMENTS_CACHE_KEY, JSON.stringify(list)).catch((err) =>
+      console.warn("Could not cache appointments", err)
+    );
+  };
+
+  const loadAppointments = async () => {
+    try {
+      const list = await api.listAppointments();
+      showAppointments(list);
+      await offerLocalUpload(list);
+    } catch (err) {
+      const cached = await AsyncStorage.getItem(APPOINTMENTS_CACHE_KEY);
+      if (cached) setAppointments(JSON.parse(cached));
+      if (errorKey(err, "") !== "sessionExpired") {
+        showAlert(t("errorTitle") || "Error", t(errorKey(err, "appointmentsLoadFailed")));
+      }
+    }
+  };
+
+  // Versions before the API stored appointments only on the device, under "appointments".
+  const offerLocalUpload = async (serverList: Appointment[]) => {
+    const raw = await AsyncStorage.getItem("appointments");
+    const local: Appointment[] = raw ? JSON.parse(raw) : [];
+    if (local.length === 0 || (await AsyncStorage.getItem("appointmentsUploadDeclined"))) return;
+    showAlert(t("uploadAppointmentsTitle"), t("uploadAppointmentsBody", { number: local.length }), [
+      {
+        text: t("cancel") || "Cancel",
+        style: "cancel",
+        onPress: () => AsyncStorage.setItem("appointmentsUploadDeclined", "1"),
+      },
+      {
+        text: t("upload"),
+        onPress: async () => {
+          const uploaded = [...serverList];
+          const remaining = [...local];
+          try {
+            while (remaining.length > 0) {
+              const { provider, date, time } = remaining[0];
+              uploaded.push(await api.createAppointment({ provider, date, time }));
+              remaining.shift();
+              // Saved after each one so a retry never uploads duplicates.
+              await AsyncStorage.setItem("appointments", JSON.stringify(remaining));
+            }
+          } catch (err) {
+            showAlert(t("errorTitle") || "Error", t(errorKey(err, "appointmentSaveFailed")));
+          }
+          showAppointments(uploaded);
+        },
+      },
+    ]);
+  };
 
   const buildMarkedDates = (appts: Appointment[], previewDate?: string) => {
     const result: MarkedDates = {};
@@ -145,7 +185,8 @@ export default function AppointmentsScreen() {
 
       const [year, month, day] = appt.date.split("-").map(Number);
       const triggerDate = new Date(year, month - 1, day, hour, minute);
-      const secondsUntilTrigger = Math.max((triggerDate.getTime() - new Date().getTime()) / 1000, 1);
+      const secondsUntilTrigger = (triggerDate.getTime() - Date.now()) / 1000;
+      if (secondsUntilTrigger < 1) return; // already past, nothing to remind about
 
       await Notifications.scheduleNotificationAsync({
         content: {
@@ -164,24 +205,31 @@ export default function AppointmentsScreen() {
 
   const handleAddAppointment = async () => {
     if (!provider || !date || !time) {
-      Alert.alert(t("errorTitle") || "Error", t("fillAllFields") || "Please fill out all fields.");
+      showAlert(t("errorTitle") || "Error", t("fillAllFields") || "Please fill out all fields.");
       return;
     }
 
     if (!isValidDate(date)) {
-      Alert.alert(t("errorTitle") || "Error", t("date") + " must be a valid date (YYYY-MM-DD)");
+      showAlert(t("errorTitle") || "Error", t("date") + " must be a valid date (YYYY-MM-DD)");
       return;
     }
 
     if (!isValidTime(time)) {
-      Alert.alert(t("errorTitle") || "Error", "Time must be in format HH:MM AM/PM (e.g. 10:00 AM)");
+      showAlert(t("errorTitle") || "Error", "Time must be in format HH:MM AM/PM (e.g. 10:00 AM)");
       return;
     }
 
-    const newAppt: Appointment = { id: (appointments.length + 1).toString(), provider, date, time };
-    const updatedAppointments = [...appointments, newAppt];
-    setAppointments(updatedAppointments);
-    setMarkedDates(buildMarkedDates(updatedAppointments));
+    let newAppt: Appointment;
+    setSaving(true);
+    try {
+      newAppt = await api.createAppointment({ provider, date, time });
+    } catch (err) {
+      showAlert(t("errorTitle") || "Error", t(errorKey(err, "appointmentSaveFailed")));
+      return;
+    } finally {
+      setSaving(false);
+    }
+    showAppointments([...appointments, newAppt]);
 
     setTimeout(() => flatListRef.current?.scrollToEnd({ animated: true }), 150);
     scheduleNotification(newAppt);
@@ -191,13 +239,8 @@ export default function AppointmentsScreen() {
     setTime("");
   };
 
-  // Save appointments and update calendar marks when the list changes.
+  // Update calendar marks when the list changes.
   useEffect(() => {
-    try {
-      AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(appointments));
-    } catch (e) {
-      // ignore storage errors
-    }
     // baseline marked dates from appointments — only update state when different
     const md = buildMarkedDates(appointments);
     const serialized = JSON.stringify(md);
@@ -393,11 +436,11 @@ export default function AppointmentsScreen() {
             </>
           )}
 
-          <TouchableOpacity activeOpacity={0.85} style={styles.button} onPress={handleAddAppointment}><Text style={styles.buttonText}>{t("addAppointment") || "Add Appointment"}</Text></TouchableOpacity>
+          <TouchableOpacity activeOpacity={0.85} style={styles.button} onPress={handleAddAppointment} disabled={saving}><Text style={styles.buttonText}>{t("addAppointment") || "Add Appointment"}</Text></TouchableOpacity>
         </View>
       </View>
     </KeyboardAvoidingView>
-  ), [markedDates, provider, date, time, showDatePicker, showTimePicker, t]);
+  ), [markedDates, provider, date, time, showDatePicker, showTimePicker, saving, appointments, t]);
 
   return (
     <View style={styles.container}>

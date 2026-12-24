@@ -1,4 +1,5 @@
 {
   "compilerOptions": {},
+  "exclude": ["node_modules", "dist", "src/layout.tsx"],
   "extends": "expo/tsconfig.base"
 }

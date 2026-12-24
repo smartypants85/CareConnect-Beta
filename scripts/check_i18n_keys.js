@@ -39,7 +39,7 @@ for (const f of files) {
     keys.forEach(k => allKeys.add(k));
 }
 
-const enPath = path.join(src, 'App', 'locales', 'en.json');
+const enPath = path.join(src, 'app', 'locales', 'en.json');
 let en = {};
 let enKeys = [];
 try {

@@ -1,9 +1,13 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, StyleSheet, TextInput, TouchableOpacity, Alert, Platform, StatusBar } from "react-native";
+import { View, Text, StyleSheet, TextInput, TouchableOpacity, ScrollView, ActivityIndicator } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as Location from "expo-location";
 import { useTranslation } from "react-i18next";
 import themeFile from "../../theme";
+import { api, errorKey, ProviderResults } from "../../api/client";
+import { saveUser } from "../../api/session";
+import Directory from "../../components/Directory";
+import { showAlert } from "../../utils/alert";
 
 export default function LandingScreen() {
     const { t } = useTranslation();
@@ -12,6 +16,9 @@ export default function LandingScreen() {
     const [insurance, setInsurance] = useState("");
     const [specialty, setSpecialty] = useState("");
     const [location, setLocation] = useState("");
+    const [results, setResults] = useState<ProviderResults | null>(null);
+    const [searched, setSearched] = useState({ specialty: "", location: "", insurance: "" });
+    const [loading, setLoading] = useState(false);
 
     useEffect(() => {
         const fetchUser = async () => {
@@ -19,6 +26,14 @@ export default function LandingScreen() {
             if (userData) {
                 const parsed = JSON.parse(userData);
                 setUsername(parsed.username);
+            }
+            try {
+                // Also confirms the session is still valid; an expired one returns to Welcome.
+                const user = await api.getMe();
+                await saveUser(user);
+                setUsername(user.username);
+            } catch (err) {
+                console.warn("Could not refresh the profile", err);
             }
         };
         fetchUser();
@@ -28,7 +43,7 @@ export default function LandingScreen() {
         try {
             let { status } = await Location.requestForegroundPermissionsAsync();
             if (status !== "granted") {
-                Alert.alert(t("permissionDenied") || "Permission Denied", t("locationPermissionRequired") || "Location permission is required to use current location.");
+                showAlert(t("permissionDenied") || "Permission Denied", t("locationPermissionRequired") || "Location permission is required to use current location.");
                 return;
             }
 
@@ -37,19 +52,29 @@ export default function LandingScreen() {
             setLocation(`${latitude.toFixed(4)}, ${longitude.toFixed(4)}`);
         } catch (error) {
             console.error(error);
-            Alert.alert(t("error") || "Error", t("locationFailed") || "Could not get current location. Try again.");
+            showAlert(t("error") || "Error", t("locationFailed") || "Could not get current location. Try again.");
         }
     };
 
-    const handleSearch = () => {
-        console.log("Search clicked:", { insurance, specialty, location });
-        Alert.alert(t("search") || "Search", `${t("searchingForProviders") || "Searching for providers in location:"} ${location}`);
+    const runSearch = async (filters: typeof searched, page: number) => {
+        setLoading(true);
+        try {
+            const next = await api.searchProviders(filters, page);
+            setResults((prev) => (page > 1 && prev ? { ...next, providers: [...prev.providers, ...next.providers] } : next));
+            setSearched(filters);
+        } catch (err) {
+            showAlert(t("error"), t(errorKey(err, "searchFailed")));
+        } finally {
+            setLoading(false);
+        }
     };
 
+    const handleSearch = () => runSearch({ specialty, location, insurance }, 1);
+
     return (
-        <View style={styles.container}>
+        <ScrollView style={styles.screen} contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
             <View style={{ height: 40 }} />
-            <Text style={styles.title}>{username ? t("welcome", { username }) : (t("welcome") || `Welcome${username ? `, ${username}` : ""}!`)}</Text>
+            <Text style={styles.title}>{username ? t("welcome", { username }) : t("welcomeTitle")}</Text>
             <Text style={styles.subtitle}>
                 {t("landingIntro") || "Find healthcare providers who understand you. Enter any fields below to search."}
             </Text>
@@ -80,19 +105,35 @@ export default function LandingScreen() {
                 <Text style={styles.locationButtonText}>{t("useCurrentLocation") || "Use Current Location"}</Text>
             </TouchableOpacity>
 
-            <TouchableOpacity style={[styles.locationButton, styles.searchButton]} onPress={handleSearch}>
+            <TouchableOpacity style={[styles.locationButton, styles.searchButton]} onPress={handleSearch} disabled={loading}>
                 <Text style={styles.locationButtonText}>{t("search") || "Search"}</Text>
             </TouchableOpacity>
-        </View>
+
+            {results && !results.insuranceVerified ? <Text style={styles.notice}>{t("insuranceNotVerified", { insurance: searched.insurance })}</Text> : null}
+            {results ? <Directory items={results.providers} total={results.total} /> : null}
+            {loading ? <ActivityIndicator color={themeFile.colors.mid} style={{ marginVertical: 12 }} /> : null}
+            {results && !loading && results.providers.length < results.total ? (
+                <TouchableOpacity style={styles.locationButton} onPress={() => runSearch(searched, results.page + 1)}>
+                    <Text style={styles.locationButtonText}>{t("showMore")}</Text>
+                </TouchableOpacity>
+            ) : null}
+        </ScrollView>
     );
 }
 
 const styles = StyleSheet.create({
-    container: {
+    screen: {
         flex: 1,
         backgroundColor: themeFile.colors.white,
-        paddingVertical: 70,
-        paddingBottom: 70,
+    },
+    notice: {
+        width: "100%",
+        color: themeFile.colors.text,
+        marginTop: 4,
+    },
+    container: {
+        paddingTop: 70,
+        paddingBottom: 110,
         paddingHorizontal: 20,
         alignItems: "center",
     },

@@ -1,4 +1,9 @@
 export type Provider = {
+    id?: string
+    facility?: string
+    address?: string
+    acceptsMedicare?: boolean
+    distanceMiles?: number
     name: string
     specialty: string
     conditions: string[]

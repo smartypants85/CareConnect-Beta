@@ -8,31 +8,27 @@ export default function PrivacyScreen() {
 
     return (
         <ScrollView contentContainerStyle={styles.container}>
-            <Text style={styles.title}>{t('privacyTitle') || 'Privacy & Data'}</Text>
+            <Text style={styles.title}>{t('privacyTitle')}</Text>
             <Text style={styles.paragraph}>
-                {t('privacyIntro') || 'This app stores a small amount of data locally on your device to provide a better experience.'}
+                {t('privacyIntro')}
             </Text>
 
-            <Text style={styles.subtitle}>{t('storedKeys') || 'Stored data'}</Text>
+            <Text style={styles.subtitle}>{t('storedKeys')}</Text>
             <View style={styles.listItem}>
                 <Text style={styles.bold}>user</Text>
-                <Text style={styles.paragraph}>{t('storedUser') || 'Non-sensitive profile data (username, language, health notes).'}</Text>
-            </View>
-            <View style={styles.listItem}>
-                <Text style={styles.bold}>userPassword</Text>
-                <Text style={styles.paragraph}>{t('storedPassword') || 'Stored securely using platform secure storage (Keychain / Keystore).'}</Text>
+                <Text style={styles.paragraph}>{t('storedUser')}</Text>
             </View>
             <View style={styles.listItem}>
                 <Text style={styles.bold}>userToken</Text>
-                <Text style={styles.paragraph}>{t('storedToken') || 'Local auth state to keep you logged in.'}</Text>
+                <Text style={styles.paragraph}>{t('storedToken')}</Text>
             </View>
             <View style={styles.listItem}>
-                <Text style={styles.bold}>appointments</Text>
-                <Text style={styles.paragraph}>{t('storedAppointments') || 'Saved appointment entries for the calendar.'}</Text>
+                <Text style={styles.bold}>appointmentsCache</Text>
+                <Text style={styles.paragraph}>{t('storedAppointments')}</Text>
             </View>
 
             <Text style={styles.paragraph}>
-                {t('privacyOutro') || 'You can delete your account from Settings to remove profile and secure data. Notifications are scheduled on-device and do not leave your phone.'}
+                {t('privacyOutro')}
             </Text>
         </ScrollView>
     );
