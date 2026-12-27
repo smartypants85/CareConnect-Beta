@@ -14,6 +14,7 @@ import { MaterialIcons } from "@expo/vector-icons";
 import { I18nextProvider, useTranslation } from "react-i18next";
 import i18n from "./i18n";
 import themeFile from "../theme";
+import { FeedbackProvider } from "../feedback/FeedbackProvider";
 
 // Screens
 import WelcomeScreen from "./screens/Welcome";
@@ -158,6 +159,14 @@ function AppTabs() {
   );
 }
 
+function AppTabsWithFeedback() {
+  return (
+    <FeedbackProvider>
+      <AppTabs />
+    </FeedbackProvider>
+  );
+}
+
 // Root Stack
 export default function AppRoot() {
   // The server rejected our token: it expired or the password was changed elsewhere.
@@ -175,7 +184,7 @@ export default function AppRoot() {
         <AnyStack.Navigator screenOptions={{ headerShown: false }}>
           <AnyStack.Screen name="Welcome" component={WelcomeScreen} />
           <AnyStack.Screen name="SignUp" component={SignUpScreen} />
-          <AnyStack.Screen name="AppTabs" component={AppTabs} />
+          <AnyStack.Screen name="AppTabs" component={AppTabsWithFeedback} />
           <AnyStack.Screen
             name="Privacy"
             component={PrivacyScreen}

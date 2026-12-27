@@ -19,6 +19,8 @@ import themeFile from "../../theme";
 import { api, Appointment, errorKey } from "../../api/client";
 import { APPOINTMENTS_CACHE_KEY } from "../../api/session";
 import { showAlert } from "../../utils/alert";
+import { useFeedback } from "../../feedback/FeedbackProvider";
+import { ASK_AFTER_MS, hasStarted, startTime } from "../../feedback/timing";
 let DateTimePicker: any = null;
 try {
   DateTimePicker = eval("require")("@react-native-datetimepicker/datetimepicker");
@@ -37,6 +39,7 @@ type MarkedDates = {
 
 export default function AppointmentsScreen() {
   const { t } = useTranslation();
+  const { askAbout, sent } = useFeedback();
 
   const [appointments, setAppointments] = useState<Appointment[]>([]);
   const [provider, setProvider] = useState("");
@@ -174,30 +177,26 @@ export default function AppointmentsScreen() {
     return re.test(s.trim());
   };
 
-  const scheduleNotification = async (appt: Appointment) => {
+  const notifyAt = async (when: number, title: string, body: string) => {
+    const seconds = (when - Date.now()) / 1000;
+    if (seconds < 1) return; // already past, nothing to remind about
+    await Notifications.scheduleNotificationAsync({
+      content: { title, body, sound: "default" },
+      trigger: { type: "timeInterval", seconds } as any,
+    });
+  };
+
+  const scheduleNotifications = async (appt: Appointment) => {
+    const start = startTime(appt);
+    if (start === undefined) return;
     try {
-      const [hourStr, minStrWithAMPM] = appt.time.split(":");
-      const [minutes, ampm] = minStrWithAMPM.split(" ");
-      let hour = parseInt(hourStr, 10);
-      const minute = parseInt(minutes, 10);
-      if (ampm && ampm.toUpperCase() === "PM" && hour < 12) hour += 12;
-      if (ampm && ampm.toUpperCase() === "AM" && hour === 12) hour = 0;
-
-      const [year, month, day] = appt.date.split("-").map(Number);
-      const triggerDate = new Date(year, month - 1, day, hour, minute);
-      const secondsUntilTrigger = (triggerDate.getTime() - Date.now()) / 1000;
-      if (secondsUntilTrigger < 1) return; // already past, nothing to remind about
-
-      await Notifications.scheduleNotificationAsync({
-        content: {
-          title: t("upcomingAppointmentTitle") || "Upcoming Appointment",
-          body:
-            t("upcomingAppointmentBody", { provider: appt.provider, time: appt.time }) ||
-            `You have an appointment with ${appt.provider} at ${appt.time}`,
-          sound: "default",
-        },
-        trigger: { type: "timeInterval", seconds: secondsUntilTrigger } as any,
-      });
+      await notifyAt(
+        start,
+        t("upcomingAppointmentTitle") || "Upcoming Appointment",
+        t("upcomingAppointmentBody", { provider: appt.provider, time: appt.time })
+      );
+      // Opening the app from this one brings up the feedback form.
+      await notifyAt(start + ASK_AFTER_MS, t("feedbackTitle"), t("feedbackReminderBody", { provider: appt.provider }));
     } catch (e) {
       // ignore errors in Expo Go
     }
@@ -232,7 +231,7 @@ export default function AppointmentsScreen() {
     showAppointments([...appointments, newAppt]);
 
     setTimeout(() => flatListRef.current?.scrollToEnd({ animated: true }), 150);
-    scheduleNotification(newAppt);
+    scheduleNotifications(newAppt);
 
     setProvider("");
     setDate("");
@@ -277,16 +276,19 @@ export default function AppointmentsScreen() {
     };
   }, [date, appointments]);
 
-  const AppointmentCard = React.memo(({ item }: { item: Appointment }) => (
+  const renderItem = useCallback(({ item }: { item: Appointment }) => (
     <View style={styles.card}>
       <Text style={styles.provider}>{item.provider}</Text>
       <Text style={styles.datetime}>{item.date} • {item.time}</Text>
+      {item.feedback || sent[item.id] ? (
+        <Text style={styles.feedbackSent}>✓ {t("feedbackSent")}</Text>
+      ) : hasStarted(item, Date.now()) ? (
+        <TouchableOpacity style={styles.feedbackButton} onPress={() => askAbout(item)} accessibilityRole="button">
+          <Text style={styles.buttonText}>{t("feedbackGive")}</Text>
+        </TouchableOpacity>
+      ) : null}
     </View>
-  ));
-
-  const renderItem = useCallback(({ item }: { item: Appointment }) => {
-    return <AppointmentCard item={item} />;
-  }, []);
+  ), [askAbout, sent, t]);
 
   const handleDatePress = useCallback(() => {
     setShowDatePicker(true);
@@ -444,8 +446,8 @@ export default function AppointmentsScreen() {
 
   return (
     <View style={styles.container}>
-      {header}
       <FlatList
+        ListHeaderComponent={header}
         ref={(ref) => { flatListRef.current = ref; }}
         data={appointments}
         renderItem={renderItem}
@@ -527,6 +529,19 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: themeFile.colors.text,
     marginTop: 4,
+  },
+  feedbackButton: {
+    backgroundColor: themeFile.colors.mid,
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    borderRadius: 8,
+    alignSelf: "flex-start",
+    marginTop: 10,
+  },
+  feedbackSent: {
+    color: themeFile.colors.accent,
+    fontWeight: "600",
+    marginTop: 10,
   },
   pickerButton: {
     justifyContent: "center",
