@@ -4,6 +4,8 @@ import { Platform } from "react-native";
 import { api, Session, User } from "./client";
 
 export const APPOINTMENTS_CACHE_KEY = "appointmentsCache";
+/** Ids of appointments the person chose not to review when asked. */
+export const FEEDBACK_DISMISSED_KEY = "feedbackDismissed";
 
 /** Earlier versions kept the password on the device; tokens replace it. */
 async function removeStoredPassword() {
@@ -31,7 +33,7 @@ export async function clearPrivateData() {
     const { username, language } = JSON.parse(raw);
     await AsyncStorage.setItem("user", JSON.stringify({ username, language }));
   }
-  await AsyncStorage.multiRemove(["userToken", APPOINTMENTS_CACHE_KEY]);
+  await AsyncStorage.multiRemove(["userToken", APPOINTMENTS_CACHE_KEY, FEEDBACK_DISMISSED_KEY]);
 }
 
 export async function signOut() {
@@ -46,6 +48,6 @@ export async function signOut() {
 
 export async function deleteAccount() {
   await api.deleteMe();
-  await AsyncStorage.multiRemove(["user", "userToken", "userLanguage", APPOINTMENTS_CACHE_KEY]);
+  await AsyncStorage.multiRemove(["user", "userToken", "userLanguage", APPOINTMENTS_CACHE_KEY, FEEDBACK_DISMISSED_KEY]);
   await removeStoredPassword();
 }

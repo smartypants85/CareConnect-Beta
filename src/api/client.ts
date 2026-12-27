@@ -87,8 +87,19 @@ async function request<T>(method: string, path: string, body?: unknown): Promise
 
 export type User = { id: string; username: string; language: string; healthData: string };
 export type Session = { user: User; token: string };
-export type Appointment = { id: string; provider: string; date: string; time: string };
-export type NewAppointment = Omit<Appointment, "id">;
+export type VisitOutcome = "seen" | "turned_away" | "did_not_go";
+export type InfoCorrect = "yes" | "no" | "not_sure";
+export type WrongInfo = "phone" | "address" | "hours" | "insurance" | "languages" | "cost" | "services";
+export type NewFeedback = {
+  outcome: VisitOutcome;
+  /** Whether the clinic's website was right. Null when the person didn't go. */
+  infoCorrect: InfoCorrect | null;
+  wrongInfo: WrongInfo[];
+  comment: string;
+};
+export type Feedback = NewFeedback & { submittedAt: string };
+export type Appointment = { id: string; provider: string; date: string; time: string; feedback?: Feedback | null };
+export type NewAppointment = Pick<Appointment, "provider" | "date" | "time">;
 export type ProviderResults = {
   total: number;
   page: number;
@@ -107,6 +118,8 @@ export const api = {
   deleteMe: () => request<void>("DELETE", "/user/me"),
   listAppointments: () => request<Appointment[]>("GET", "/appointments"),
   createAppointment: (appt: NewAppointment) => request<Appointment>("POST", "/appointments", appt),
+  sendFeedback: (appointmentId: string, feedback: NewFeedback) =>
+    request<Appointment>("PUT", `/appointments/${appointmentId}/feedback`, feedback),
   searchProviders: (filters: { specialty: string; location: string; insurance: string }, page = 1) =>
     request<ProviderResults>("GET", `/providers?${toQuery({ ...filters, page: String(page) })}`),
 };
