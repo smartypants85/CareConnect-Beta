@@ -172,6 +172,7 @@
     "matchInsuranceYes": "Принимают: {{insurance}}",
     "matchInsuranceCheck": "Уточните, принимают ли: {{insurance}}",
     "matchNeedYes": "Есть услуга: {{need}}",
+    "matchNeedOrg": "Есть в некоторых отделениях: {{need}}. Уточните, в каком.",
     "matchNeedCheck": "Здесь не указано: {{need}}. Уточните по телефону.",
     "matchRestart": "Изменить ответы",
     "matchDone": "Готово",

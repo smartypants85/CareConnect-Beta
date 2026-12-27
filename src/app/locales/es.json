@@ -172,6 +172,7 @@
     "matchInsuranceYes": "Acepta: {{insurance}}",
     "matchInsuranceCheck": "Pregunta si aceptan: {{insurance}}",
     "matchNeedYes": "Ofrece: {{need}}",
+    "matchNeedOrg": "Se ofrece en algunas de sus sedes: {{need}}. Pregunta en cuál.",
     "matchNeedCheck": "No indicado aquí: {{need}}. Llama para preguntar.",
     "matchRestart": "Cambiar mis respuestas",
     "matchDone": "Listo",

@@ -19,11 +19,16 @@ export type Clinic = {
   city: string;
   state: string;
   zip: string;
+  lat: number;
+  lng: number;
   phone: string;
   website: string;
   /** Page for booking or becoming a patient, when the clinic has one. */
   bookingUrl: string | null;
+  /** Offered at this site. */
   services: Need[];
+  /** Offered by the same organization, though not confirmed for this site. */
+  orgServices: Need[];
   /** Keyed by language code; "*" means any language. */
   languages: Partial<Record<Language | "*", LanguageSupport>>;
   /** Only what the clinic states. A missing plan was not stated, not refused. */
@@ -44,6 +49,7 @@ export type ZipTable = Record<string, number[]>;
 export type Answers = { need: Need; language: Language; insurance: Insurance; zip: string };
 
 export type LanguageStatus = LanguageSupport | "ask" | "unknown";
+export type NeedStatus = "site" | "organization" | "unknown";
 export type Match = {
   clinic: Clinic;
   /** 0 to 100 */
@@ -51,7 +57,7 @@ export type Match = {
   miles: number;
   language: LanguageStatus;
   insuranceListed: boolean;
-  needListed: boolean;
+  need: NeedStatus;
 };
 
 /** Most important first: language, insurance, need, distance. */
@@ -73,6 +79,8 @@ const LANGUAGE_SCORE: Record<LanguageStatus, number> = {
  * Kept below 1/3 so that insurance (30) still outweighs need (20).
  */
 const INSURANCE_NOT_STATED = 0.3;
+
+const NEED_SCORE: Record<NeedStatus, number> = { site: 1, organization: 0.5, unknown: 0 };
 
 function languageStatus(clinic: Clinic, language: Language): LanguageStatus {
   if (language === "en") return "staff";
@@ -97,19 +105,24 @@ export function matchClinics(answers: Answers, clinics: Clinic[], zips: ZipTable
   const insurance = answers.insurance === "unsure" ? "uninsured" : answers.insurance;
 
   const all = clinics
-    .filter((clinic) => zips[clinic.zip])
+    // A site that only does, say, dental work can't help with anything else.
+    .filter((clinic) => clinic.services.includes("primary") || clinic.services.includes(answers.need))
     .map((clinic): Match => {
-      const miles = milesBetween(home, zips[clinic.zip]);
+      const miles = milesBetween(home, [clinic.lat, clinic.lng]);
       const language = languageStatus(clinic, answers.language);
       const insuranceListed =
         clinic.insurance.includes(insurance) || (clinic.federallyFunded && insurance !== "private");
-      const needListed = clinic.services.includes(answers.need);
+      const need: NeedStatus = clinic.services.includes(answers.need)
+        ? "site"
+        : clinic.orgServices.includes(answers.need)
+          ? "organization"
+          : "unknown";
       const score =
         WEIGHTS.language * LANGUAGE_SCORE[language] +
         WEIGHTS.insurance * (insuranceListed ? 1 : INSURANCE_NOT_STATED) +
-        WEIGHTS.need * (needListed ? 1 : 0) +
+        WEIGHTS.need * NEED_SCORE[need] +
         WEIGHTS.distance * Math.max(0, 1 - miles / NEARBY_MILES);
-      return { clinic, score: Math.round(score * 10) / 10, miles, language, insuranceListed, needListed };
+      return { clinic, score: Math.round(score * 10) / 10, miles, language, insuranceListed, need };
     });
 
   const byScore = (a: Match, b: Match) => b.score - a.score || a.miles - b.miles;

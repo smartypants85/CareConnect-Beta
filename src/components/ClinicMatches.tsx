@@ -2,7 +2,7 @@ import React from "react";
 import { Linking, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import themeFile from "../theme";
-import type { Answers, LanguageStatus, Match } from "../match";
+import type { Answers, LanguageStatus, Match, NeedStatus } from "../match";
 import { showAlert } from "../utils/alert";
 
 const LANGUAGE_KEYS: Record<LanguageStatus, string> = {
@@ -11,6 +11,12 @@ const LANGUAGE_KEYS: Record<LanguageStatus, string> = {
   written: "matchLangWritten",
   ask: "matchLangAsk",
   unknown: "matchLangUnknown",
+};
+
+const NEED_KEYS: Record<NeedStatus, string> = {
+  site: "matchNeedYes",
+  organization: "matchNeedOrg",
+  unknown: "matchNeedCheck",
 };
 
 /** Keeps addresses and phone numbers in order inside Arabic text. */
@@ -36,9 +42,9 @@ export default function ClinicMatches({ matches, answers, rtl }: { matches: Matc
 
   return (
     <View style={styles.container}>
-      {matches.map(({ clinic, miles, language, insuranceListed, needListed }) => {
+      {matches.map(({ clinic, miles, language, insuranceListed, need }) => {
         const insurance = t(`matchInsurance_${answers.insurance === "unsure" ? "uninsured" : answers.insurance}`);
-        const need = t(`matchNeed_${answers.need}`);
+        const needName = t(`matchNeed_${answers.need}`);
         return (
           <View key={clinic.id} style={styles.card}>
             <Text style={[styles.name, align]}>{clinic.name}</Text>
@@ -47,7 +53,7 @@ export default function ClinicMatches({ matches, answers, rtl }: { matches: Matc
             <View style={styles.reasons}>
               {reason(language === "staff" || language === "interpreter", t(LANGUAGE_KEYS[language], { language: t(`languageNames.${answers.language}`) }))}
               {reason(insuranceListed, t(insuranceListed ? "matchInsuranceYes" : "matchInsuranceCheck", { insurance }))}
-              {reason(needListed, t(needListed ? "matchNeedYes" : "matchNeedCheck", { need }))}
+              {reason(need === "site", t(NEED_KEYS[need], { need: needName }))}
             </View>
             <TouchableOpacity accessibilityRole="link" style={styles.book} onPress={() => open(clinic.bookingUrl ?? clinic.website)}>
               <Text style={styles.bookText}>{t(clinic.bookingUrl ? "matchBook" : "matchWebsite")}</Text>

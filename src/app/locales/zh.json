@@ -172,6 +172,7 @@
     "matchInsuranceYes": "接受:{{insurance}}",
     "matchInsuranceCheck": "请询问是否接受:{{insurance}}",
     "matchNeedYes": "提供:{{need}}",
+    "matchNeedOrg": "其部分地点提供:{{need}}。请询问具体地点。",
     "matchNeedCheck": "此处未注明:{{need}}。请致电询问。",
     "matchRestart": "修改我的回答",
     "matchDone": "完成",

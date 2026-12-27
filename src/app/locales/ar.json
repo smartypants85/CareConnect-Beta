@@ -172,6 +172,7 @@
     "matchInsuranceYes": "تقبل: {{insurance}}",
     "matchInsuranceCheck": "اسأل إن كانت تقبل: {{insurance}}",
     "matchNeedYes": "تقدم: {{need}}",
+    "matchNeedOrg": "متوفر في بعض فروعها: {{need}}. اسأل عن الفرع.",
     "matchNeedCheck": "غير مذكور هنا: {{need}}. اتصل للاستفسار.",
     "matchRestart": "تغيير إجاباتي",
     "matchDone": "تم",

@@ -1,1242 +1,312 @@
 [
-  {
-    "id": "amplify-southeast-raleigh",
-    "name": "Amplify Health – Southeast Raleigh",
-    "address": "1011 Rock Quarry Rd",
-    "city": "Raleigh",
-    "state": "NC",
-    "zip": "27610",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy",
-      "women"
-    ],
-    "languages": {
-      "es": "staff"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-cary",
-    "name": "Amplify Health – Cary",
-    "address": "173 High House Rd",
-    "city": "Cary",
-    "state": "NC",
-    "zip": "27511",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-apex",
-    "name": "Amplify Health – Apex",
-    "address": "212 South Salem St",
-    "city": "Apex",
-    "state": "NC",
-    "zip": "27502",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary",
-      "pharmacy",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-louisburg",
-    "name": "Amplify Health – Louisburg",
-    "address": "205 Sandalwood Ave",
-    "city": "Louisburg",
-    "state": "NC",
-    "zip": "27549",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary",
-      "pharmacy",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-fuquay-varina",
-    "name": "Amplify Health – Fuquay-Varina",
-    "address": "130 N Judd Parkway NE",
-    "city": "Fuquay-Varina",
-    "state": "NC",
-    "zip": "27526",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-wake-forest",
-    "name": "Amplify Health – Wake Forest",
-    "address": "110 Capcom Ave",
-    "city": "Wake Forest",
-    "state": "NC",
-    "zip": "27587",
-    "phone": "9198333111",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "primary",
-      "children",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "amplify-starlight",
-    "name": "Amplify Health – Starlight Pediatrics and Women's Health",
-    "address": "500 Holly Springs Rd",
-    "city": "Holly Springs",
-    "state": "NC",
-    "zip": "27540",
-    "phone": "9197625113",
-    "website": "https://amplifyhealth.org/",
-    "bookingUrl": "https://amplifyhealth.org/patients/",
-    "services": [
-      "children",
-      "women"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://amplifyhealth.org/patients/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "neighbor-raleigh",
-    "name": "NeighborHealth Center",
-    "address": "2605 Blue Ridge Rd, Suite 225",
-    "city": "Raleigh",
-    "state": "NC",
-    "zip": "27607",
-    "phone": "9842228000",
-    "website": "https://neighborhealthcenter.org/",
-    "bookingUrl": "https://neighborhealthcenter.org/new-patient/",
-    "services": [
-      "primary",
-      "children",
-      "women",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://neighborhealthcenter.org/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "lincoln-main",
-    "name": "Lincoln Community Health Center",
-    "address": "1301 Fayetteville St",
-    "city": "Durham",
-    "state": "NC",
-    "zip": "27707",
-    "phone": "9199564034",
-    "website": "https://lincolnchc.org/",
-    "bookingUrl": "https://lincolnchc.org/patient-information/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://lincolnchc.org/locations/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "piedmont-carrboro",
-    "name": "Piedmont Health – Carrboro",
-    "address": "301 Lloyd St",
-    "city": "Carrboro",
-    "state": "NC",
-    "zip": "27510",
-    "phone": "9199428741",
-    "website": "https://piedmonthealth.org/",
-    "bookingUrl": "https://piedmontportal.myezyaccess.com/ezbooking/",
-    "services": [
-      "primary",
-      "children",
-      "women",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://piedmonthealth.org/medical-services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "piedmont-burlington",
-    "name": "Piedmont Health – Burlington",
-    "address": "221 N Graham Hopedale Rd",
-    "city": "Burlington",
-    "state": "NC",
-    "zip": "27217",
-    "phone": "3365703739",
-    "website": "https://piedmonthealth.org/",
-    "bookingUrl": "https://piedmontportal.myezyaccess.com/ezbooking/",
-    "services": [
-      "primary",
-      "children",
-      "women",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://piedmonthealth.org/medical-services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "piedmont-siler-city",
-    "name": "Piedmont Health – Siler City",
-    "address": "224 S 10th St",
-    "city": "Siler City",
-    "state": "NC",
-    "zip": "27344",
-    "phone": "9196631744",
-    "website": "https://piedmonthealth.org/",
-    "bookingUrl": "https://piedmontportal.myezyaccess.com/ezbooking/",
-    "services": [
-      "primary",
-      "children",
-      "women",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://piedmonthealth.org/medical-services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "cchc-university",
-    "name": "Charlotte Community Health Clinic – University",
-    "address": "8401 Medical Plaza Dr, Suite 300",
-    "city": "Charlotte",
-    "state": "NC",
-    "zip": "28262",
-    "phone": "7043166561",
-    "website": "https://charlottecommunityhealth.org/",
-    "bookingUrl": "https://charlottecommunityhealth.org/en/for-patients/become-a-patient/",
-    "services": [
-      "primary",
-      "children",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "cchc-west",
-    "name": "Charlotte Community Health Clinic – West",
-    "address": "5301 Wilkinson Blvd",
-    "city": "Charlotte",
-    "state": "NC",
-    "zip": "28208",
-    "phone": "7043166561",
-    "website": "https://charlottecommunityhealth.org/",
-    "bookingUrl": "https://charlottecommunityhealth.org/en/for-patients/become-a-patient/",
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "cww-main",
-    "name": "C. W. Williams Community Health Center",
-    "address": "3333 Wilkinson Blvd",
-    "city": "Charlotte",
-    "state": "NC",
-    "zip": "28208",
-    "phone": "7043937720",
-    "website": "https://cwwilliams.org/",
-    "bookingUrl": "https://cwwilliams.org/book-appointment/",
-    "services": [
-      "primary",
-      "dental",
-      "women",
-      "mental",
-      "pharmacy",
-      "children"
-    ],
-    "languages": {},
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://cwwilliams.org/patient-info/payments-insurance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "camino-charlotte",
-    "name": "Camino Health Center",
-    "address": "201 Stetson Dr",
-    "city": "Charlotte",
-    "state": "NC",
-    "zip": "28262",
-    "phone": "7045965606",
-    "website": "https://camino.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "dental",
-      "mental"
-    ],
-    "languages": {
-      "es": "staff"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": false,
-    "source": "https://enlacelatinonc.org/en/Camino-Salud-Medical-and-Dental-Services-Charlotte/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "kintegra-gastonia",
-    "name": "Kintegra Health – Gastonia",
-    "address": "2721 X Ray Dr",
-    "city": "Gastonia",
-    "state": "NC",
-    "zip": "28054",
-    "phone": "7048742255",
-    "website": "https://www.kintegra.org/",
-    "bookingUrl": "https://www.kintegra.org/appointments/",
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy",
-      "vision"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.kintegra.org/patient-info-language-assistance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "kintegra-statesville",
-    "name": "Kintegra Health – Statesville",
-    "address": "1022 Shelton Ave",
-    "city": "Statesville",
-    "state": "NC",
-    "zip": "28677",
-    "phone": "7048381234",
-    "website": "https://www.kintegra.org/",
-    "bookingUrl": "https://www.kintegra.org/appointments/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.kintegra.org/patient-info-language-assistance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "kintegra-lexington",
-    "name": "Kintegra Health – Lexington",
-    "address": "420 N Salisbury St",
-    "city": "Lexington",
-    "state": "NC",
-    "zip": "27292",
-    "phone": "3362496215",
-    "website": "https://www.kintegra.org/",
-    "bookingUrl": "https://www.kintegra.org/appointments/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.kintegra.org/patient-info-language-assistance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "kintegra-hickory",
-    "name": "Kintegra Health – Hickory",
-    "address": "133 1st Ave SE",
-    "city": "Hickory",
-    "state": "NC",
-    "zip": "28602",
-    "phone": "8289944544",
-    "website": "https://www.kintegra.org/",
-    "bookingUrl": "https://www.kintegra.org/appointments/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.kintegra.org/patient-info-language-assistance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "kintegra-shelby",
-    "name": "Kintegra Health – Shelby",
-    "address": "1758 E Dixon Blvd",
-    "city": "Shelby",
-    "state": "NC",
-    "zip": "28152",
-    "phone": "7044800685",
-    "website": "https://www.kintegra.org/",
-    "bookingUrl": "https://www.kintegra.org/appointments/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.kintegra.org/patient-info-language-assistance/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "wncchs-minnie-jones",
-    "name": "Western NC Community Health Services – Minnie Jones Health Center",
-    "address": "257 Biltmore Ave",
-    "city": "Asheville",
-    "state": "NC",
-    "zip": "28801",
-    "phone": "8282850622",
-    "website": "https://www.wncchs.org/",
-    "bookingUrl": "https://www.wncchs.org/appointment",
-    "services": [
-      "primary",
-      "mental",
-      "pharmacy",
-      "dental",
-      "women",
-      "children"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.wncchs.org/locations",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "wncchs-hominy-valley",
-    "name": "Western NC Community Health Services – Hominy Valley Health Center",
-    "address": "1914 Smokey Park Hwy",
-    "city": "Candler",
-    "state": "NC",
-    "zip": "28715",
-    "phone": "8282850622",
-    "website": "https://www.wncchs.org/",
-    "bookingUrl": "https://www.wncchs.org/appointment",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.wncchs.org/locations",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "wncchs-mcdowell",
-    "name": "Western NC Community Health Services – McDowell Health Center",
-    "address": "136 Creekview Ct",
-    "city": "Marion",
-    "state": "NC",
-    "zip": "28752",
-    "phone": "8285836733",
-    "website": "https://www.wncchs.org/",
-    "bookingUrl": "https://www.wncchs.org/appointment",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.wncchs.org/locations",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "mahec-asheville",
-    "name": "MAHEC",
-    "address": "121 Hendersonville Rd",
-    "city": "Asheville",
-    "state": "NC",
-    "zip": "28803",
-    "phone": "8282574400",
-    "website": "https://mahec.net/",
-    "bookingUrl": "https://mahec.net/schedule",
-    "services": [
-      "primary",
-      "women",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [],
-    "federallyFunded": true,
-    "source": "https://mahec.net/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "brh-hendersonville",
-    "name": "Blue Ridge Health – Hendersonville",
-    "address": "2579 Chimney Rock Rd",
-    "city": "Hendersonville",
-    "state": "NC",
-    "zip": "28792",
-    "phone": "8286924289",
-    "website": "https://www.brchs.com/",
-    "bookingUrl": "https://www.brchs.com/patients/new-patient/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "children",
-      "women",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.brchs.com/patients/pricing-payment/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "brh-sylva",
-    "name": "Blue Ridge Health – Sylva",
-    "address": "293 Hospital Rd, Suite B",
-    "city": "Sylva",
-    "state": "NC",
-    "zip": "28779",
-    "phone": "8286318711",
-    "website": "https://www.brchs.com/",
-    "bookingUrl": "https://www.brchs.com/patients/new-patient/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "children",
-      "women",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.brchs.com/patients/pricing-payment/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "brh-bryson-city",
-    "name": "Blue Ridge Health – Bryson City",
-    "address": "264 Hwy 19 S, Suite 4",
-    "city": "Bryson City",
-    "state": "NC",
-    "zip": "28713",
-    "phone": "8283411060",
-    "website": "https://www.brchs.com/",
-    "bookingUrl": "https://www.brchs.com/patients/new-patient/",
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "children",
-      "women",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.brchs.com/patients/pricing-payment/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "hcch-boone",
-    "name": "High Country Community Health – Boone",
-    "address": "935 State Farm Rd",
-    "city": "Boone",
-    "state": "NC",
-    "zip": "28607",
-    "phone": "8282623886",
-    "website": "https://highcountrycommunityhealth.com/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://highcountrycommunityhealth.com/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "hcch-newland",
-    "name": "High Country Community Health – Newland",
-    "address": "448 Cranberry St",
-    "city": "Newland",
-    "state": "NC",
-    "zip": "28657",
-    "phone": "8287370221",
-    "website": "https://highcountrycommunityhealth.com/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://highcountrycommunityhealth.com/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "hcch-morganton",
-    "name": "High Country Community Health – Morganton",
-    "address": "301 E Meeting St, Suite 101",
-    "city": "Morganton",
-    "state": "NC",
-    "zip": "28655",
-    "phone": "8286240300",
-    "website": "https://highcountrycommunityhealth.com/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://highcountrycommunityhealth.com/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "uhc-southside",
-    "name": "United Health Centers – Southside",
-    "address": "3051 Kernersville Rd",
-    "city": "Winston-Salem",
-    "state": "NC",
-    "zip": "27107",
-    "phone": "3369551379",
-    "website": "https://uhcenters.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "dental",
-      "mental"
-    ],
-    "languages": {},
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://uhcenters.org/locations/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "uhc-peters-creek",
-    "name": "United Health Centers – Peters Creek",
-    "address": "2101 Peters Creek Pkwy, Suites 16-19",
-    "city": "Winston-Salem",
-    "state": "NC",
-    "zip": "27127",
-    "phone": "3369551379",
-    "website": "https://uhcenters.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://uhcenters.org/locations/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "tapm-northwood",
-    "name": "Triad Adult and Pediatric Medicine – Family Medicine at Northwood",
-    "address": "300 W Northwood St",
-    "city": "Greensboro",
-    "state": "NC",
-    "zip": "27401",
-    "phone": "3363559696",
-    "website": "https://tapmedicine.com/",
-    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://tapmedicine.com/services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "tapm-arlington",
-    "name": "Triad Adult and Pediatric Medicine – Family Medicine at Arlington",
-    "address": "1205 Arlington St",
-    "city": "Greensboro",
-    "state": "NC",
-    "zip": "27406",
-    "phone": "3363333348",
-    "website": "https://tapmedicine.com/",
-    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://tapmedicine.com/services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "tapm-elm",
-    "name": "Triad Adult and Pediatric Medicine – Family Medicine at Elm",
-    "address": "606 N Elm St",
-    "city": "High Point",
-    "state": "NC",
-    "zip": "27262",
-    "phone": "3368840224",
-    "website": "https://tapmedicine.com/",
-    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
-    "services": [
-      "primary",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://tapmedicine.com/services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "tapm-wendover",
-    "name": "Triad Adult and Pediatric Medicine – Pediatrics at Wendover",
-    "address": "1046 E Wendover Ave",
-    "city": "Greensboro",
-    "state": "NC",
-    "zip": "27405",
-    "phone": "3362721050",
-    "website": "https://tapmedicine.com/",
-    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
-    "services": [
-      "children",
-      "mental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://tapmedicine.com/services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "tapm-dental",
-    "name": "Triad Adult and Pediatric Medicine – Dental (children)",
-    "address": "231 Plaza Ln, 2nd Floor",
-    "city": "High Point",
-    "state": "NC",
-    "zip": "27263",
-    "phone": "3365795555",
-    "website": "https://tapmedicine.com/",
-    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
-    "services": [
-      "dental"
-    ],
-    "languages": {
-      "*": "interpreter"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://tapmedicine.com/services/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "mednorth-wilmington",
-    "name": "MedNorth Health Center",
-    "address": "917 N 4th St",
-    "city": "Wilmington",
-    "state": "NC",
-    "zip": "28401",
-    "phone": "9103430270",
-    "website": "https://mednorth.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "mental",
-      "dental",
-      "children",
-      "women",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://mednorth.org/payment-options/",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "rcchc-ahoskie",
-    "name": "Roanoke Chowan Community Health Center – Ahoskie",
-    "address": "120 Health Center Dr",
-    "city": "Ahoskie",
-    "state": "NC",
-    "zip": "27910",
-    "phone": "2523323548",
-    "website": "https://www.rcchc.org/",
-    "bookingUrl": "https://mychart.ochin.org/mychart/",
-    "services": [
-      "primary",
-      "children",
-      "pharmacy",
-      "dental",
-      "mental"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://www.rcchc.org",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "goshen-faison",
-    "name": "Goshen Medical Center – Faison",
-    "address": "444 SW Center St",
-    "city": "Faison",
-    "state": "NC",
-    "zip": "28341",
-    "phone": "9102670421",
-    "website": "https://goshenmedical.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://goshenmedical.org",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "goshen-goldsboro",
-    "name": "Goshen Medical Center – Goldsboro",
-    "address": "2701 Medical Office Pl",
-    "city": "Goldsboro",
-    "state": "NC",
-    "zip": "27534",
-    "phone": "9197398680",
-    "website": "https://goshenmedical.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://goshenmedical.org",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "goshen-new-bern",
-    "name": "Goshen Medical Center – New Bern",
-    "address": "4007 M L King Jr Blvd",
-    "city": "New Bern",
-    "state": "NC",
-    "zip": "28562",
-    "phone": "2527729995",
-    "website": "https://goshenmedical.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "children",
-      "dental",
-      "mental",
-      "pharmacy"
-    ],
-    "languages": {
-      "es": "written"
-    },
-    "insurance": [
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://goshenmedical.org",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "rhcc-pembroke",
-    "name": "Robeson Health Care Corporation – Pembroke",
-    "address": "307 E Wardell Dr",
-    "city": "Pembroke",
-    "state": "NC",
-    "zip": "28372",
-    "phone": "9105212816",
-    "website": "https://rhcchealth.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "mental",
-      "dental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://rhcchealth.org",
-    "checked": "2026-12-27"
-  },
-  {
-    "id": "rhcc-lumberton",
-    "name": "Robeson Health Care Corporation – Lumberton",
-    "address": "1309 E 5th St",
-    "city": "Lumberton",
-    "state": "NC",
-    "zip": "28358",
-    "phone": "9103705031",
-    "website": "https://rhcchealth.org/",
-    "bookingUrl": null,
-    "services": [
-      "primary",
-      "mental",
-      "dental",
-      "pharmacy"
-    ],
-    "languages": {},
-    "insurance": [
-      "medicaid",
-      "medicare",
-      "private",
-      "uninsured"
-    ],
-    "federallyFunded": true,
-    "source": "https://rhcchealth.org",
-    "checked": "2026-12-27"
-  }
+{"id":"bps-h80-000114","name":"Rural Health Group – Roanoke Rapids","address":"2066 NC Highway 125","city":"Roanoke Rapids","state":"NC","zip":"27870","lat":36.4043,"lng":-77.6478,"phone":"2525365000","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-000250","name":"Goshen Medical Center – Beulaville","address":"119 Crossover Rd","city":"Beulaville","state":"NC","zip":"28518","lat":34.9294,"lng":-77.7697,"phone":"9102983125","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-000391","name":"CommWell Health – Salemburg","address":"500 S Fayetteville St","city":"Salemburg","state":"NC","zip":"28385","lat":35.0094,"lng":-78.5075,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-000437","name":"Lincoln Community Health Center – Lyon Park Clinic","address":"1313 Halley St","city":"Durham","state":"NC","zip":"27707","lat":35.9893,"lng":-78.9199,"phone":"9195364205","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-000489","name":"Kinston Health – Kinston","address":"324 N Queen St","city":"Kinston","state":"NC","zip":"28501","lat":35.2633,"lng":-77.5814,"phone":"2525224350","website":"https://www.kinstonhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-000629","name":"Agape Health Services – Washington, Martin Luther King Jr Dr","address":"120 W Martin Luther King Jr Dr","city":"Washington","state":"NC","zip":"27889","lat":35.5465,"lng":-77.0534,"phone":"2529400602","website":"https://www.agapechc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.agapechc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-000848","name":"Roanoke Chowan Community Health Center – Colerain Primary Care","address":"109 W River St","city":"Colerain","state":"NC","zip":"27924","lat":36.2013,"lng":-76.769,"phone":"2523562404","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-000857","name":"Rural Health Group – Rich Square","address":"200 S Main St","city":"Rich Square","state":"NC","zip":"27869","lat":36.2728,"lng":-77.2858,"phone":"2525392082","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-000965","name":"Cabarrus Rowan Community Health Centers – Logan Family Medicine","address":"298 Lincoln St SW","city":"Concord","state":"NC","zip":"28025","lat":35.3984,"lng":-80.5796,"phone":"7047922242","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-001000","name":"Rural Health Group – Pediatrics and Dental","address":"2064 NC Highway 125","city":"Roanoke Rapids","state":"NC","zip":"27870","lat":36.4042,"lng":-77.6486,"phone":"2525365000","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary","dental","children"],"orgServices":["mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-001097","name":"Contentnea Health – KBR, Snow Hill","address":"205 Martin L King Jr Pkwy","city":"Snow Hill","state":"NC","zip":"28580","lat":35.4536,"lng":-77.6822,"phone":"2527474199","website":"https://contentnea.org/","bookingUrl":"https://contentnea.org/contact-us/","services":["primary"],"orgServices":["dental","mental","women"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://contentnea.org","checked":"2026-12-27"},
+{"id":"bps-h80-001105","name":"Rural Health Group – Jackson","address":"9425 NC Highway 305","city":"Jackson","state":"NC","zip":"27845","lat":36.41,"lng":-77.4362,"phone":"2525341661","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-001142","name":"Cabarrus Rowan Community Health Centers – Mcgill Family Medicine","address":"202D McGill Ave NW","city":"Concord","state":"NC","zip":"28025","lat":35.4173,"lng":-80.5972,"phone":"7047922242","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-001167","name":"C. W. Williams Community Health Center – Wilkinson Blvd","address":"3333 Wilkinson Boulevard","city":"Charlotte","state":"NC","zip":"28208","lat":35.2242,"lng":-80.8961,"phone":"7043937720","website":"https://cwwilliams.org/","bookingUrl":"https://cwwilliams.org/book-appointment/","services":["primary","children","women","dental","mental","pharmacy"],"orgServices":[],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://cwwilliams.org/patient-info/payments-insurance/","checked":"2026-12-27"},
+{"id":"bps-h80-001441","name":"Carolina Family Health Centers – Wilson Community Health Center","address":"303 Green St E","city":"Wilson","state":"NC","zip":"27893","lat":35.7251,"lng":-77.9072,"phone":"2522439800","website":"https://www.cfhcnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cfhcnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-001501","name":"Lincoln Community Health Center – Durham County Human Services","address":"414 E Main St","city":"Durham","state":"NC","zip":"27701","lat":35.992,"lng":-78.8964,"phone":"9195607726","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-001640","name":"Goshen Medical Center – Community Health Services","address":"325 NC Highway 55 W","city":"Mount Olive","state":"NC","zip":"28365","lat":35.2118,"lng":-78.0766,"phone":"9196585900","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-001642","name":"Amplify Health – Apex","address":"212 S Salem St","city":"Apex","state":"NC","zip":"27502","lat":35.729,"lng":-78.8534,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","mental","pharmacy"],"orgServices":["children","dental","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-001819","name":"Piedmont Health – Scott Community Health Center","address":"5270 Union Ridge Rd","city":"Burlington","state":"NC","zip":"27217","lat":36.2129,"lng":-79.397,"phone":"3364213247","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-001845","name":"Lincoln Community Health Center – Durham","address":"1301 Fayetteville St","city":"Durham","state":"NC","zip":"27707","lat":35.9806,"lng":-78.8977,"phone":"9199564000","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-001925","name":"Contentnea Health – Greene Dental","address":"6 Professional Dr","city":"Snow Hill","state":"NC","zip":"28580","lat":35.4539,"lng":-77.6815,"phone":"2527473846","website":"https://contentnea.org/","bookingUrl":"https://contentnea.org/contact-us/","services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://contentnea.org","checked":"2026-12-27"},
+{"id":"bps-h80-001955","name":"Kintegra Health – Family Medicine - Hudson","address":"991 W Hudson Blvd","city":"Gastonia","state":"NC","zip":"28052","lat":35.2342,"lng":-81.2035,"phone":"7048535079","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-002082","name":"Contentnea Health – Bernstein","address":"261 Belvoir Rd","city":"Greenville","state":"NC","zip":"27834","lat":35.6371,"lng":-77.3661,"phone":"2526956352","website":"https://contentnea.org/","bookingUrl":"https://contentnea.org/contact-us/","services":["primary"],"orgServices":["dental","mental","women"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://contentnea.org","checked":"2026-12-27"},
+{"id":"bps-h80-002088","name":"Goshen Medical Center – Goldsboro","address":"2701 Medical Office Pl","city":"Goldsboro","state":"NC","zip":"27534","lat":35.402,"lng":-77.9534,"phone":"9197398680","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-002194","name":"CommWell Health – Newton Grove/Spivey's Corner - Dental","address":"1508 Maple Grove Church Rd, Unit A","city":"Dunn","state":"NC","zip":"28334","lat":35.2421,"lng":-78.4515,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-002213","name":"Kintegra Health – Family Medicine - Statesville","address":"1022 Shelton Ave","city":"Statesville","state":"NC","zip":"28677","lat":35.7699,"lng":-80.8848,"phone":"7047682080","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-002262","name":"Roanoke Chowan Community Health Center – Murfreesboro Primary Care","address":"305 Beechwood Blvd","city":"Murfreesboro","state":"NC","zip":"27855","lat":36.4395,"lng":-77.0885,"phone":"2523983638","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-002454","name":"Blue Ridge Health – Hendersonville","address":"2579 Chimney Rock Rd","city":"Hendersonville","state":"NC","zip":"28792","lat":35.3497,"lng":-82.4312,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-002496","name":"Kintegra Health – Family Medicine - 3rd Ave","address":"111 E 3rd Ave","city":"Gastonia","state":"NC","zip":"28052","lat":35.2589,"lng":-81.1806,"phone":"7048743300","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-002522","name":"Goshen Medical Center – Warsaw","address":"603 E College St","city":"Warsaw","state":"NC","zip":"28398","lat":35.0023,"lng":-78.0813,"phone":"9102933900","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-002600","name":"Lincoln Community Health Center – Walltown Clinic","address":"815 Broad St","city":"Durham","state":"NC","zip":"27705","lat":36.0111,"lng":-78.9199,"phone":"9194161254","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-002772","name":"Amplify Health – Fuquay-Varina","address":"130 N Judd Pkwy NE","city":"Fuquay Varina","state":"NC","zip":"27526","lat":35.5865,"lng":-78.7811,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","mental"],"orgServices":["children","dental","pharmacy","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-002897","name":"Goshen Medical Center – Faison Dental Services","address":"460 SW Center St","city":"Faison","state":"NC","zip":"28341","lat":35.1525,"lng":-78.1068,"phone":"9102670951","website":"https://goshenmedical.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-003107","name":"Piedmont Health – Siler City Community Health Center","address":"224 S 10th Ave","city":"Siler City","state":"NC","zip":"27344","lat":35.7245,"lng":-79.4484,"phone":"9196631744","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-003127","name":"Anson Regional Medical Services – Wadesboro","address":"203 Salisbury St","city":"Wadesboro","state":"NC","zip":"28170","lat":34.9679,"lng":-80.0789,"phone":"7046946700","website":"https://www.arms-chc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.arms-chc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-003209","name":"Rural Health Group – Lake Gaston","address":"108 Mosby Ave","city":"Littleton","state":"NC","zip":"27850","lat":36.4337,"lng":-77.9124,"phone":"2525865411","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-003334","name":"Stedman-Wade Health Services – Wade Family Medical Center","address":"7118 Main St","city":"Wade","state":"NC","zip":"28395","lat":35.1592,"lng":-78.73,"phone":"9104836694","website":"https://www.swhs-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-003568","name":"Goshen Medical Center – Lamberts","address":"130 NE Center St","city":"Mount Olive","state":"NC","zip":"28365","lat":35.1961,"lng":-78.0661,"phone":"9196582505","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-003635","name":"Goshen Medical Center – Faison","address":"444 SW Center St","city":"Faison","state":"NC","zip":"28341","lat":35.1101,"lng":-78.136,"phone":"9102670421","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-003770","name":"Robeson Health Care Corporation – Julian T. Pierce Health Center","address":"307 E Wardell Dr","city":"Pembroke","state":"NC","zip":"28372","lat":34.6847,"lng":-79.1824,"phone":"9105212816","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-003957","name":"Carolina Family Health Centers – Harvest Family Health Center","address":"8250 South Nc 58","city":"Elm City","state":"NC","zip":"27822","lat":35.8667,"lng":-77.941,"phone":"2524437744","website":"https://www.cfhcnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cfhcnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-004030","name":"Robeson Health Care Corporation – Maxton Medical Center","address":"610 E Dr Martin Luther King Jr Dr","city":"Maxton","state":"NC","zip":"28364","lat":34.7329,"lng":-79.3422,"phone":"9108445253","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-004081","name":"Rural Health Group – Dental at Jackson","address":"9409 NC Highway 305","city":"Jackson","state":"NC","zip":"27845","lat":36.4096,"lng":-77.436,"phone":"2525365920","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-004085","name":"Bertie County Rural Health Association – Windsor Community Health Center","address":"104 Rhodes Ave","city":"Windsor","state":"NC","zip":"27983","lat":35.9887,"lng":-76.9301,"phone":"2527941835","website":"https://bcrha.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-004227","name":"Carolina Family Health Centers – Freedom Hill Community Health Center","address":"162 NC Highway 33 E","city":"Tarboro","state":"NC","zip":"27886","lat":35.8752,"lng":-77.5241,"phone":"2526410514","website":"https://www.cfhcnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cfhcnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-004319","name":"Piedmont Health – Carrboro Community Health Center","address":"301 Lloyd St","city":"Carrboro","state":"NC","zip":"27510","lat":35.9135,"lng":-79.0698,"phone":"9199428741","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-004338","name":"CommWell Health – Tar Heel","address":"16526 NC Highway 87 W","city":"Tar Heel","state":"NC","zip":"28392","lat":34.7571,"lng":-78.8035,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-004346","name":"Compassion Health Care – Caswell Family Medical Center","address":"439 US Highway 158 W","city":"Yanceyville","state":"NC","zip":"27379","lat":36.4167,"lng":-79.3581,"phone":"3366949331","website":"https://compassionhealthcare.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-004559","name":"Piedmont Health – Moncure Community Health Center","address":"7228 Moncure Pittsboro Rd","city":"Moncure","state":"NC","zip":"27559","lat":35.6314,"lng":-79.0962,"phone":"9195424991","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-004621","name":"CommWell Health – Penderlea","address":"5531 Eleanor Roosevelt Ln","city":"Willard","state":"NC","zip":"28478","lat":34.6573,"lng":-78.049,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-004788","name":"Goshen Medical Center – Plainview Health Services","address":"360 E Charity Rd","city":"Rose Hill","state":"NC","zip":"28458","lat":34.8224,"lng":-77.9276,"phone":"9102893086","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-004834","name":"Bertie County Rural Health Association – Lewiston Community Health Center","address":"307 S Main St","city":"Lewiston Woodville","state":"NC","zip":"27849","lat":36.12,"lng":-77.1784,"phone":"2523482545","website":"https://bcrha.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-004910","name":"Goshen Medical Center – Clinton","address":"906 N US 421 Hwy","city":"Clinton","state":"NC","zip":"28328","lat":35.0162,"lng":-78.3445,"phone":"9105921462","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-005011","name":"Goshen Medical Center – Garland","address":"105 Lisbon Ave","city":"Garland","state":"NC","zip":"28441","lat":34.7831,"lng":-78.3939,"phone":"9105291827","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-005040","name":"Goshen Medical Center – Bolton","address":"213 9th St","city":"Bolton","state":"NC","zip":"28423","lat":34.3205,"lng":-78.4073,"phone":"9106558300","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-005236","name":"Person Family Medical Center – Roxboro","address":"702 N Main St","city":"Roxboro","state":"NC","zip":"27573","lat":36.4022,"lng":-78.978,"phone":"3365999271","website":"https://www.personfamilymedical.com/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.personfamilymedical.com/","checked":"2026-12-27"},
+{"id":"bps-h80-005241","name":"Piedmont Health – Charles Drew Community Health Center","address":"221 N Graham Hopedale Rd","city":"Burlington","state":"NC","zip":"27217","lat":36.0987,"lng":-79.4054,"phone":"3365703739","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-005380","name":"Blue Ridge Health – Stokes Dental Center","address":"2595 Chimney Rock Rd","city":"Hendersonville","state":"NC","zip":"28792","lat":35.3503,"lng":-82.4309,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-005468","name":"Rural Health Group – Twin County","address":"204 Evans Rd","city":"Hollister","state":"NC","zip":"27844","lat":36.2491,"lng":-77.9588,"phone":"2525865151","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-005590","name":"Stedman-Wade Health Services – Stedman Family Dental Center","address":"6540 Clinton Rd","city":"Stedman","state":"NC","zip":"28391","lat":35.0179,"lng":-78.7168,"phone":"9104833150","website":"https://www.swhs-nc.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-007610","name":"Rural Health Group – Scotland Neck","address":"919 Jr High School Rd","city":"Scotland Neck","state":"NC","zip":"27874","lat":36.129,"lng":-77.4292,"phone":"2528263143","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-007819","name":"CommWell Health – Newton Grove/Spivey's Corner","address":"3331 Easy St","city":"Dunn","state":"NC","zip":"28334","lat":35.243,"lng":-78.4512,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-007821","name":"CommWell Health – Dublin - Dental","address":"73 Dixon St","city":"Dublin","state":"NC","zip":"28332","lat":34.6514,"lng":-78.7169,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-007823","name":"CommWell Health – Harrells","address":"194 Tomahawk Hwy","city":"Harrells","state":"NC","zip":"28444","lat":34.7256,"lng":-78.1941,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-008055","name":"Rural Health Group – Norlina","address":"110 Division St","city":"Norlina","state":"NC","zip":"27563","lat":36.4452,"lng":-78.1923,"phone":"2524562009","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-008118","name":"Rural Health Group – Whitakers","address":"105 SE Railroad St","city":"Whitakers","state":"NC","zip":"27891","lat":36.105,"lng":-77.7125,"phone":"2524372171","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-008191","name":"Rural Health Group – Henderson and Dental","address":"100 W Parkview Dr","city":"Henderson","state":"NC","zip":"27536","lat":36.3382,"lng":-78.4274,"phone":"2524383549","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary","dental"],"orgServices":["children","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-008439","name":"Lincoln Community Health Center – Holton Wellness Center","address":"401 N Driver St","city":"Durham","state":"NC","zip":"27703","lat":35.9896,"lng":-78.8788,"phone":"9195308210","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-008610","name":"Western NC Community Health Services – Minnie Jones Health Center","address":"257 Biltmore Ave","city":"Asheville","state":"NC","zip":"28801","lat":35.5857,"lng":-82.5519,"phone":"8282850622","website":"https://www.wncchs.org/","bookingUrl":"https://www.wncchs.org/appointment","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.wncchs.org/locations","checked":"2026-12-27"},
+{"id":"bps-h80-008712","name":"Goshen Medical Center – Wallace","address":"110 Eastwood Dr","city":"Wallace","state":"NC","zip":"28466","lat":34.7473,"lng":-77.9604,"phone":"9102852330","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-008741","name":"Kintegra Health – Behavioral Health - Gastonia","address":"409 S Oakland St","city":"Gastonia","state":"NC","zip":"28052","lat":35.2585,"lng":-81.1802,"phone":"7048749005","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-008820","name":"Goshen Medical Center – Clinton Dental Services","address":"908 N US 421 Hwy","city":"Clinton","state":"NC","zip":"28328","lat":35.0164,"lng":-78.3446,"phone":"9102990991","website":"https://goshenmedical.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-008898","name":"Goshen Medical Center – Warsaw Wellness Center","address":"113 S Pine St","city":"Warsaw","state":"NC","zip":"28398","lat":34.9988,"lng":-78.0902,"phone":"9102937246","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-009334","name":"Goshen Medical Center – Fremont","address":"109 S Sycamore St","city":"Fremont","state":"NC","zip":"27830","lat":35.5431,"lng":-77.9744,"phone":"9192424382","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-010150","name":"Agape Health Services – Agape Community Health Clinic - Williamston","address":"1130 Godwin Dr","city":"Williamston","state":"NC","zip":"27892","lat":35.8381,"lng":-77.0687,"phone":"2529452011","website":"https://www.agapechc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.agapechc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-010157","name":"Kintegra Health – Family Medicine - Highland","address":"609 N Highland St","city":"Gastonia","state":"NC","zip":"28052","lat":35.2713,"lng":-81.1947,"phone":"7047724700","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-010660","name":"Piedmont Health – Prospect Hill Community Health Center","address":"322 Main St","city":"Prospect Hill","state":"NC","zip":"27314","lat":36.2491,"lng":-79.1847,"phone":"3365623311","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-011111","name":"Goshen Medical Center – New River","address":"1200 Hargett St","city":"Jacksonville","state":"NC","zip":"28540","lat":34.7504,"lng":-77.4137,"phone":"9102191082","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-011361","name":"Goshen Medical Center – Rosewood","address":"104A Adair Dr","city":"Goldsboro","state":"NC","zip":"27530","lat":35.4245,"lng":-78.0621,"phone":"9196484435","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-011576","name":"Mountain Community Health Partnership – Bakersville Community Health Center","address":"86 N Mitchell Ave","city":"Bakersville","state":"NC","zip":"28705","lat":36.0159,"lng":-82.1572,"phone":"8286882104","website":"https://mchp.care/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-011640","name":"OIC Family Medical Center – Rocky Mount","address":"111 S Fairview Rd","city":"Rocky Mount","state":"NC","zip":"27801","lat":35.9292,"lng":-77.7738,"phone":"2524463333","website":"https://www.oicone.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-011674","name":"Kintegra Health – Family Medicine - Lexington","address":"420 N Salisbury St","city":"Lexington","state":"NC","zip":"27292","lat":35.8266,"lng":-80.2487,"phone":"3362496215","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-011720","name":"Rural Health Group – Enfield","address":"114 Market St","city":"Enfield","state":"NC","zip":"27823","lat":36.1794,"lng":-77.6662,"phone":"2524452332","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-012353","name":"Roanoke Chowan Community Health Center – Ahoskie Comprehensive Care","address":"120 Health Center Dr","city":"Ahoskie","state":"NC","zip":"27910","lat":36.2962,"lng":-76.992,"phone":"2523323548","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-012507","name":"Blue Ridge Health – Hendersonville Family Health Center","address":"709 N Justice St","city":"Hendersonville","state":"NC","zip":"28791","lat":35.3192,"lng":-82.47,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-012869","name":"CommWell Health – Smithfield","address":"507 N Brightleaf Blvd, Suite 209","city":"Smithfield","state":"NC","zip":"27577","lat":35.5137,"lng":-78.3354,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-012922","name":"Triad Adult and Pediatric Medicine – Pediatrics at Wendover","address":"1046 E Wendover Ave","city":"Greensboro","state":"NC","zip":"27405","lat":36.0876,"lng":-79.7724,"phone":"3362721050","website":"https://tapmedicine.com/","bookingUrl":"https://tapmedicine.com/new-patient-forms/","services":["children"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://tapmedicine.com/services/","checked":"2026-12-27"},
+{"id":"bps-h80-012926","name":"Kintegra Health – Family Medicine - Hickory","address":"133 1st Ave SE","city":"Hickory","state":"NC","zip":"28602","lat":35.731,"lng":-81.3362,"phone":"7048743356","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-013115","name":"Ocracoke Health Center – Ocracoke","address":"305 Back Rd","city":"Ocracoke","state":"NC","zip":"27960","lat":35.1126,"lng":-75.9787,"phone":"2529281511","website":"https://ocracokehealthcenter.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-013131","name":"Ocracoke Health Center – Engelhard Medical Center","address":"33270 US Highway 264","city":"Engelhard","state":"NC","zip":"27824","lat":35.5079,"lng":-76.024,"phone":"2529257000","website":"https://ocracokehealthcenter.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-013271","name":"Blue Ridge Health – Rutherford Health Center","address":"187 W Main St","city":"Spindale","state":"NC","zip":"28160","lat":35.358,"lng":-81.9332,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-013309","name":"CommWell Health – McGee's Crossroads","address":"70 Crape Myrtle Dr, Suite 104","city":"Benson","state":"NC","zip":"27504","lat":35.5174,"lng":-78.5543,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-013478","name":"High Country Community Health – Avery Medical Site","address":"448 Cranberry St","city":"Newland","state":"NC","zip":"28657","lat":36.0905,"lng":-81.9283,"phone":"8287370221","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-013479","name":"Rural Health Group – HRMC","address":"250 Smith Church Rd","city":"Roanoke Rapids","state":"NC","zip":"27870","lat":36.4324,"lng":-77.6462,"phone":"2523089699","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-013666","name":"Goshen Medical Center – Cape Fear","address":"3613 Cape Center Drive","city":"Fayetteville","state":"NC","zip":"28304","lat":35.0365,"lng":-78.9357,"phone":"9103541720","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-013913","name":"Gateway Community Health Centers – Gatesville","address":"501 Main St","city":"Gatesville","state":"NC","zip":"27938","lat":36.4088,"lng":-76.7534,"phone":"2523571226","website":"https://www.gatewaycommunityhealthcentersinc.com/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-013958","name":"OIC Family Medical Center – Happy Hill","address":"300 N Grace St","city":"Rocky Mount","state":"NC","zip":"27804","lat":35.9463,"lng":-77.8009,"phone":"2522109856","website":"https://www.oicone.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-013970","name":"Goshen Medical Center – Fairview","address":"408 Fairview Street","city":"Clinton","state":"NC","zip":"28328","lat":35.0136,"lng":-78.3268,"phone":"9105962400","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-013974","name":"High Country Community Health – Watauga Dental","address":"108 Doctors Dr","city":"Boone","state":"NC","zip":"28607","lat":36.1983,"lng":-81.6551,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-014304","name":"High Country Community Health – Avery Dental Clinic","address":"504 Pineola St","city":"Newland","state":"NC","zip":"28657","lat":36.0841,"lng":-81.9291,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-014333","name":"Contentnea Health – Pamlico","address":"313 Main St","city":"Bayboro","state":"NC","zip":"28515","lat":35.1427,"lng":-76.7728,"phone":"2527452070","website":"https://contentnea.org/","bookingUrl":"https://contentnea.org/contact-us/","services":["primary"],"orgServices":["dental","mental","women"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://contentnea.org","checked":"2026-12-27"},
+{"id":"bps-h80-014413","name":"CommWell Health – Shallotte - Medical","address":"341 Whiteville Rd NW","city":"Shallotte","state":"NC","zip":"28470","lat":33.9721,"lng":-78.3969,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-014545","name":"Person Family Medical Center – Person Family Dental Center Caswell Site","address":"1076 NC Highway 86 N","city":"Yanceyville","state":"NC","zip":"27379","lat":36.4084,"lng":-79.3379,"phone":"3366945462","website":"https://www.personfamilymedical.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.personfamilymedical.com/","checked":"2026-12-27"},
+{"id":"bps-h80-014905","name":"Goshen Medical Center – Chadbourn","address":"110 N Brown St","city":"Chadbourn","state":"NC","zip":"28431","lat":34.3231,"lng":-78.8262,"phone":"9106541701","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-014956","name":"United Health Centers – Commons","address":"1430 Felicity Ln","city":"Winston Salem","state":"NC","zip":"27101","lat":36.1144,"lng":-80.1892,"phone":"3362938728","website":"https://uhcenters.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://uhcenters.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-015110","name":"Charlotte Community Health Clinic – University","address":"8401 Medical Plaza Dr, Suite 300","city":"Charlotte","state":"NC","zip":"28262","lat":35.3191,"lng":-80.7767,"phone":"7043166561","website":"https://charlottecommunityhealth.org/","bookingUrl":"https://charlottecommunityhealth.org/en/for-patients/become-a-patient/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/","checked":"2026-12-27"},
+{"id":"bps-h80-015126","name":"Craven County Community Health Center – New Bern","address":"2818 Neuse Blvd","city":"New Bern","state":"NC","zip":"28562","lat":35.1233,"lng":-77.0821,"phone":"2526364920","website":"https://www.cravencountync.gov/153/Health","bookingUrl":null,"services":["primary"],"orgServices":["dental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cravencountync.gov/153/Health","checked":"2026-12-27"},
+{"id":"bps-h80-015190","name":"Kintegra Health – Pediatric Medicine and Kintegra Family Dentistry -Statesville","address":"518 Brookdale Dr","city":"Statesville","state":"NC","zip":"28677","lat":35.7982,"lng":-80.8764,"phone":"7048741910","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental","children"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-015359","name":"Cabarrus Rowan Community Health Centers – Northern Rowan Family Medicine","address":"300 N Salisbury Ave","city":"Spencer","state":"NC","zip":"28159","lat":35.6929,"lng":-80.4264,"phone":"7042162630","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-015731","name":"AppHealthCare – Alleghany County","address":"157 Health Services Rd","city":"Sparta","state":"NC","zip":"28675","lat":36.4924,"lng":-81.1459,"phone":"3363725641","website":"https://www.apphealthcare.com/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","women"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.apphealthcare.com","checked":"2026-12-27"},
+{"id":"bps-h80-015746","name":"AppHealthCare – Ashe Health Center","address":"413 McConnell St","city":"Jefferson","state":"NC","zip":"28640","lat":36.4171,"lng":-81.4788,"phone":"3362469449","website":"https://www.apphealthcare.com/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","women"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.apphealthcare.com","checked":"2026-12-27"},
+{"id":"bps-h80-016922","name":"Kintegra Health – Family Dentistry - Hickory","address":"3070 11th Avenue Dr SE","city":"Hickory","state":"NC","zip":"28602","lat":35.713,"lng":-81.2703,"phone":"7048741902","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-017158","name":"Amplify Health – Southeast Raleigh","address":"1011 Rock Quarry Rd","city":"Raleigh","state":"NC","zip":"27610","lat":35.767,"lng":-78.6155,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","children","dental","mental","pharmacy","women"],"orgServices":[],"languages":{"es":"staff"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-017413","name":"Appalachian Mountain Health – Dental","address":"7 McDowell St, Suite 200","city":"Asheville","state":"NC","zip":"28801","lat":35.5833,"lng":-82.5556,"phone":"8282574745","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-017414","name":"Rural Health Group – Women's Health","address":"1381 Medical Center Dr","city":"Roanoke Rapids","state":"NC","zip":"27870","lat":36.4302,"lng":-77.642,"phone":"2525351414","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["women"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-017483","name":"Roanoke Chowan Community Health Center – Creswell Primary Care","address":"9500 NC Highway 94 N","city":"Creswell","state":"NC","zip":"27928","lat":35.8784,"lng":-76.4076,"phone":"2522090237","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-017641","name":"Rural Health Group – Stovall","address":"100 Durham St","city":"Stovall","state":"NC","zip":"27582","lat":36.4477,"lng":-78.5686,"phone":"9196900815","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-017662","name":"Blue Ridge Health – 7th Avenue Health Center","address":"628 7th Ave E","city":"Hendersonville","state":"NC","zip":"28792","lat":35.3224,"lng":-82.4554,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-017969","name":"Appalachian Mountain Health – Robbinsville","address":"409 Tallulah Rd","city":"Robbinsville","state":"NC","zip":"28771","lat":35.3157,"lng":-83.7995,"phone":"8284796434","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-017970","name":"Appalachian Mountain Health – Leicester","address":"711 New Leicester Hwy","city":"Asheville","state":"NC","zip":"28806","lat":35.6138,"lng":-82.6382,"phone":"8282533717","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-017999","name":"OIC Family Medical Center – FMC Guardian Court","address":"90 Guardian Ct","city":"Rocky Mount","state":"NC","zip":"27804","lat":35.9631,"lng":-77.8574,"phone":"2522123350","website":"https://www.oicone.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-018039","name":"Charlotte Community Health Clinic – West","address":"5301 Wilkinson Blvd","city":"Charlotte","state":"NC","zip":"28208","lat":35.2317,"lng":-80.9268,"phone":"7043166574","website":"https://charlottecommunityhealth.org/","bookingUrl":"https://charlottecommunityhealth.org/en/for-patients/become-a-patient/","services":["primary","dental"],"orgServices":["children","mental"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/","checked":"2026-12-27"},
+{"id":"bps-h80-018290","name":"Kintegra Health – Family Medicine - Lincolnton","address":"212 Gamble Dr","city":"Lincolnton","state":"NC","zip":"28092","lat":35.4697,"lng":-81.2357,"phone":"7047357145","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-018333","name":"CommWell Health – Bolivia","address":"4311 Old Ocean Hwy","city":"Bolivia","state":"NC","zip":"28422","lat":34.0768,"lng":-78.1419,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-018727","name":"Amplify Health – Cary","address":"173 High House Rd","city":"Cary","state":"NC","zip":"27511","lat":35.7815,"lng":-78.7982,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-018820","name":"OIC Family Medical Center – Community Health Plaza","address":"1041 Noell Ln","city":"Rocky Mount","state":"NC","zip":"27804","lat":35.9747,"lng":-77.8195,"phone":"2523168205","website":"https://www.oicone.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-018821","name":"Mountain Community Health Partnership – Celo Health Center","address":"116 Seven Mile Ridge Rd","city":"Burnsville","state":"NC","zip":"28714","lat":35.8337,"lng":-82.1821,"phone":"8286754116","website":"https://mchp.care/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-018822","name":"United Health Centers – Peters Creek Parkway","address":"2101 Peters Creek Pkwy","city":"Winston Salem","state":"NC","zip":"27127","lat":36.0706,"lng":-80.2554,"phone":"3362938730","website":"https://uhcenters.org/","bookingUrl":null,"services":["primary","dental","mental","pharmacy"],"orgServices":[],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://uhcenters.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-018937","name":"Carolina Family Health Centers – Carolina Family Dental Center","address":"8282 NC 58 S","city":"Elm City","state":"NC","zip":"27822","lat":35.8663,"lng":-77.941,"phone":"2524437764","website":"https://www.cfhcnc.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cfhcnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-019019","name":"Craven County Community Health Center – Havelock","address":"508 US Highway 70 W","city":"Havelock","state":"NC","zip":"28532","lat":34.9098,"lng":-76.9346,"phone":"2526364920","website":"https://www.cravencountync.gov/153/Health","bookingUrl":null,"services":["primary"],"orgServices":["dental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.cravencountync.gov/153/Health","checked":"2026-12-27"},
+{"id":"bps-h80-019033","name":"Triad Adult and Pediatric Medicine – Family Medicine at Arlington","address":"1205 Arlington St","city":"Greensboro","state":"NC","zip":"27406","lat":36.0561,"lng":-79.79,"phone":"3363333348","website":"https://tapmedicine.com/","bookingUrl":"https://tapmedicine.com/new-patient-forms/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://tapmedicine.com/services/","checked":"2026-12-27"},
+{"id":"bps-h80-019034","name":"Kintegra Health – Family Dentistry - Lexington","address":"32 Kirkwood Ave","city":"Lexington","state":"NC","zip":"27292","lat":35.815,"lng":-80.2507,"phone":"3362433201","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-019195","name":"AppHealthCare – Dental Center","address":"225 Court St","city":"Jefferson","state":"NC","zip":"28640","lat":36.4221,"lng":-81.471,"phone":"3362649449","website":"https://www.apphealthcare.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.apphealthcare.com","checked":"2026-12-27"},
+{"id":"bps-h80-019326","name":"Wilkes Community Health Center – Wilkesboro","address":"306 College Street","city":"Wilkesboro","state":"NC","zip":"28697","lat":36.1441,"lng":-81.1565,"phone":"3366517450","website":"https://www.wilkeshealth.com/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-019348","name":"Blue Ridge Health – Rainbow Pediatrics","address":"110 Chadwick Square Ct, Suite A","city":"Hendersonville","state":"NC","zip":"28739","lat":35.3028,"lng":-82.457,"phone":"8286988135","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["children"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-019436","name":"Blue Ridge Health – Sylva Health Center","address":"293 Hospital Rd","city":"Sylva","state":"NC","zip":"28779","lat":35.3857,"lng":-83.2051,"phone":"8286924280","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-019676","name":"Kintegra Health – Family Medicine - Thomasville","address":"611 Randolph St","city":"Thomasville","state":"NC","zip":"27360","lat":35.874,"lng":-80.0763,"phone":"3364762800","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-019698","name":"Kintegra Health – Catawba Valley Family Medicine - Northeast Hickory","address":"2365 Springs Rd NE","city":"Hickory","state":"NC","zip":"28601","lat":35.7502,"lng":-81.2897,"phone":"8282562112","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-019762","name":"Compassion Health Care – Urgent Care","address":"439 US Highway 158 W, #B","city":"Yanceyville","state":"NC","zip":"27379","lat":36.4166,"lng":-79.3581,"phone":"3366941181","website":"https://compassionhealthcare.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-021030","name":"Goshen Medical Center – Dunn","address":"801 Tilghman Drive, #A","city":"Dunn","state":"NC","zip":"28334","lat":35.308,"lng":-78.6331,"phone":"9108926500","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-021144","name":"Kintegra Health – Adult and Pediatric Medicine - XRay Dr","address":"2721 X Ray Dr","city":"Gastonia","state":"NC","zip":"28054","lat":35.2769,"lng":-81.1408,"phone":"7048742255","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary","children","mental"],"orgServices":["dental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-021392","name":"Goshen Medical Center – Whiteville","address":"5 Whiteville Town Ctr","city":"Whiteville","state":"NC","zip":"28472","lat":34.3063,"lng":-78.7176,"phone":"9102126613","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-021523","name":"Goshen Medical Center – Tabor City","address":"270 N United States Highway 701 Byp","city":"Tabor City","state":"NC","zip":"28463","lat":34.1525,"lng":-78.8597,"phone":"9106531901","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-021592","name":"Blue Ridge Health – Haywood Health Center","address":"490 Hospital Dr","city":"Clyde","state":"NC","zip":"28721","lat":35.5261,"lng":-82.9499,"phone":"8282466372","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-021608","name":"Stedman-Wade Health Services – Cumberland County Health Department","address":"1235 Ramsey St","city":"Fayetteville","state":"NC","zip":"28301","lat":35.0739,"lng":-78.8821,"phone":"9104333649","website":"https://www.swhs-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-021660","name":"High Country Community Health – Morganton","address":"301 E Meeting St, Suite 101","city":"Morganton","state":"NC","zip":"28655","lat":35.7471,"lng":-81.685,"phone":"8286240300","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-022069","name":"Goshen Medical Center – Kenansville","address":"102 N Main St","city":"Kenansville","state":"NC","zip":"28349","lat":34.9617,"lng":-77.9618,"phone":"9102750195","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-023381","name":"Rural Health Group – Drugco Express","address":"1096 E 10th St","city":"Roanoke Rapids","state":"NC","zip":"27870","lat":36.4514,"lng":-77.6465,"phone":"2525353516","website":"https://www.rhgnc.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.rhgnc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-024555","name":"Robeson Health Care Corporation – Scotland Health Center","address":"507 Lauchwood Dr","city":"Laurinburg","state":"NC","zip":"28352","lat":34.7515,"lng":-79.4709,"phone":"9105064682","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-024894","name":"Mountain Community Health Partnership – Dental Center","address":"89 N Mitchell Ave","city":"Bakersville","state":"NC","zip":"28705","lat":36.0163,"lng":-82.1572,"phone":"8285375991","website":"https://mchp.care/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-024921","name":"Kintegra Health – Catawba Valley Family Medicine - Claremont","address":"3114 W Main St","city":"Claremont","state":"NC","zip":"28610","lat":35.7145,"lng":-81.1522,"phone":"8284597324","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary","mental"],"orgServices":["children","dental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-027067","name":"Kintegra Health – Family Dentistry - Lincolnton","address":"111 Doctors Park","city":"Lincolnton","state":"NC","zip":"28092","lat":35.4681,"lng":-81.2364,"phone":"7047352230","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-027194","name":"Blue Ridge Health – Lake Lure","address":"146 Nesbitt Ridge","city":"Lake Lure","state":"NC","zip":"28746","lat":35.4135,"lng":-82.1969,"phone":"8286254400","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-027255","name":"Piedmont Health – Chapel Hill Community Health Center, 107 Conner Dr, Suite 100","address":"107 Conner Dr, Suite 100","city":"Chapel Hill","state":"NC","zip":"27514","lat":35.9299,"lng":-79.031,"phone":"9199517600","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-027435","name":"Robeson Health Care Corporation – Dr. A. J. Robinson Health Center","address":"800 Martin Luther King Jr Dr","city":"Lumberton","state":"NC","zip":"28358","lat":34.6161,"lng":-79.0174,"phone":"9103700815","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-027436","name":"Robeson Health Care Corporation – Lumberton Health Center","address":"1309 E 5th St","city":"Lumberton","state":"NC","zip":"28358","lat":34.6172,"lng":-78.9906,"phone":"9107391666","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-027566","name":"Person Family Medical Center – Person Family Behavioral Health","address":"622 N Main St","city":"Roxboro","state":"NC","zip":"27573","lat":36.4015,"lng":-78.9785,"phone":"3365999271","website":"https://www.personfamilymedical.com/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.personfamilymedical.com/","checked":"2026-12-27"},
+{"id":"bps-h80-027567","name":"Person Family Medical Center – Person Family Dental Center Roxboro Site","address":"706 N Main St","city":"Roxboro","state":"NC","zip":"27573","lat":36.4024,"lng":-78.9779,"phone":"3365999271","website":"https://www.personfamilymedical.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.personfamilymedical.com/","checked":"2026-12-27"},
+{"id":"bps-h80-027675","name":"Stedman-Wade Health Services – Wade Family Medical Center - Downtown","address":"2313 Murchison Rd","city":"Fayetteville","state":"NC","zip":"28301","lat":35.0868,"lng":-78.9073,"phone":"9104884525","website":"https://www.swhs-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-027722","name":"Kintegra Health – Catawba Valley Family Medicine - Maiden","address":"137 Island Ford Rd","city":"Maiden","state":"NC","zip":"28650","lat":35.5669,"lng":-81.194,"phone":"8284282446","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary","mental"],"orgServices":["children","dental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-027769","name":"Goshen Medical Center – Raeford","address":"102 Southern Ave","city":"Raeford","state":"NC","zip":"28376","lat":34.9722,"lng":-79.2255,"phone":"9102484600","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-028002","name":"Robeson Health Care Corporation – St. Pauls Health Center","address":"128 E Broad St","city":"Saint Pauls","state":"NC","zip":"28384","lat":34.8062,"lng":-78.9702,"phone":"9105212900","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-028012","name":"Kintegra Health – Behavioral Health - Mocksville","address":"172 S Clement St","city":"Mocksville","state":"NC","zip":"27028","lat":35.8932,"lng":-80.5626,"phone":"3367536440","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-028014","name":"Kintegra Health – Family Dentistry - Mocksville","address":"100 Ridgeview Dr","city":"Mocksville","state":"NC","zip":"27028","lat":35.8983,"lng":-80.5717,"phone":"7048535191","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-028122","name":"Blue Ridge Health – Polk","address":"161 Walker St","city":"Columbus","state":"NC","zip":"28722","lat":35.2496,"lng":-82.1974,"phone":"8288942222","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-028123","name":"Robeson Health Care Corporation – Our House Behavioral Health Therapeutic Center","address":"309 E Wardell Dr","city":"Pembroke","state":"NC","zip":"28372","lat":34.6849,"lng":-79.183,"phone":"9105211464","website":"https://rhcchealth.org/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-028124","name":"Robeson Health Care Corporation – Grace Court Behavioral Health Therapeutic Center","address":"3750 Meadow View Rd","city":"Lumberton","state":"NC","zip":"28358","lat":34.6427,"lng":-78.9835,"phone":"9106189912","website":"https://rhcchealth.org/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-028297","name":"Goshen Medical Center – Rosewood Dental Services","address":"104C Adair Dr","city":"Goldsboro","state":"NC","zip":"27530","lat":35.4245,"lng":-78.0621,"phone":"9196484437","website":"https://goshenmedical.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-028298","name":"Goshen Medical Center – Rosewood Wellness","address":"104 Adair Dr","city":"Goldsboro","state":"NC","zip":"27530","lat":35.4247,"lng":-78.0619,"phone":"9196484436","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-028386","name":"Blue Ridge Health – Brevard, 29 W French Broad St, Suite 202","address":"29 W French Broad St, Suite 202","city":"Brevard","state":"NC","zip":"28712","lat":35.2367,"lng":-82.7326,"phone":"8288838850","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-029798","name":"Cabarrus Rowan Community Health Centers – China Grove Family Medicine","address":"307 East Thom Street","city":"China Grove","state":"NC","zip":"28023","lat":35.5601,"lng":-80.5851,"phone":"7048555200","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-029950","name":"Roanoke Chowan Community Health Center – Woodland Primary Care","address":"108 W Main St","city":"Woodland","state":"NC","zip":"27897","lat":36.3308,"lng":-77.2133,"phone":"2525873141","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-030032","name":"High Country Community Health – Eastern Burke","address":"560 Malcolm Blvd","city":"Connelly Springs","state":"NC","zip":"28612","lat":35.7448,"lng":-81.5234,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-030230","name":"CommWell Health – Ocean Isle Beach - Dental","address":"1525 Ocean Isle Beach Rd SW, #2","city":"Ocean Isle Beach","state":"NC","zip":"28469","lat":33.9056,"lng":-78.4429,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-031022","name":"Kintegra Health – Family Medicine - Boiling Springs","address":"305 W College Ave","city":"Shelby","state":"NC","zip":"28152","lat":35.25,"lng":-81.6751,"phone":"7048189200","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-031285","name":"High Country Community Health – Watauga Center","address":"935 State Farm Rd","city":"Boone","state":"NC","zip":"28607","lat":36.2032,"lng":-81.656,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-031331","name":"C. W. Williams Community Health Center – Clanton Road","address":"800 Clanton Road","city":"Charlotte","state":"NC","zip":"28217","lat":35.1993,"lng":-80.883,"phone":"7043937720","website":"https://cwwilliams.org/","bookingUrl":"https://cwwilliams.org/book-appointment/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://cwwilliams.org/patient-info/payments-insurance/","checked":"2026-12-27"},
+{"id":"bps-h80-031352","name":"Robeson Health Care Corporation – Red Springs Health Center","address":"302 Mount Tabor Rd","city":"Red Springs","state":"NC","zip":"28377","lat":34.8124,"lng":-79.1688,"phone":"9102272850","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-032012","name":"Cabarrus Rowan Community Health Centers – Salisbury Health Center","address":"330 West Jake Alexander Boulevard, #102","city":"Salisbury","state":"NC","zip":"28147","lat":35.6566,"lng":-80.5002,"phone":"7047922242","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-032093","name":"Goshen Medical Center – New Bern, 4007 M L King Jr Blvd","address":"4007 M L King Jr Blvd","city":"New Bern","state":"NC","zip":"28562","lat":35.0945,"lng":-77.1174,"phone":"2527729995","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-032522","name":"MedNorth Health Center – Calhoun Drive","address":"240 Calhoun Dr","city":"Wilmington","state":"NC","zip":"28412","lat":34.1891,"lng":-77.9408,"phone":"9103400270","website":"https://mednorth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://mednorth.org/payment-options/","checked":"2026-12-27"},
+{"id":"bps-h80-032534","name":"OIC Family Medical Center – Sunset Avenue","address":"2309 Sunset Ave","city":"Rocky Mount","state":"NC","zip":"27804","lat":35.9584,"lng":-77.8254,"phone":"2522109856","website":"https://www.oicone.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-032588","name":"Blue Ridge Health – Highlands Cashier","address":"209 Hospital Dr","city":"Highlands","state":"NC","zip":"28741","lat":35.0865,"lng":-83.1845,"phone":"8284826160","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-032912","name":"Blue Ridge Health – Arden","address":"303 Airport Road","city":"Arden","state":"NC","zip":"28704","lat":35.4506,"lng":-82.5271,"phone":"8286982979","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033394","name":"Blue Ridge Health – Meridian Macon","address":"674 Highlands Road","city":"Franklin","state":"NC","zip":"28734","lat":35.1776,"lng":-83.3674,"phone":"8283490001","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033395","name":"Blue Ridge Health – Meridian 69 North Broad","address":"69 N Broad St","city":"Brevard","state":"NC","zip":"28712","lat":35.2347,"lng":-82.7338,"phone":"8288832708","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033396","name":"Blue Ridge Health – Meridian Broadview","address":"307 Broadview Rd","city":"Waynesville","state":"NC","zip":"28786","lat":35.4955,"lng":-82.9729,"phone":"8284529258","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033397","name":"Blue Ridge Health – Meridian East","address":"1207 East St","city":"Waynesville","state":"NC","zip":"28786","lat":35.496,"lng":-82.9726,"phone":"8284562997","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033399","name":"Blue Ridge Health – Swain","address":"264 Highway 19 S, Suite 4","city":"Bryson City","state":"NC","zip":"28713","lat":35.4243,"lng":-83.4523,"phone":"8283411060","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033400","name":"Blue Ridge Health – Meridian Walnut","address":"131 Walnut St","city":"Waynesville","state":"NC","zip":"28786","lat":35.4955,"lng":-82.9858,"phone":"8284568604","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-033402","name":"Kintegra Health – Family Medicine - Mocksville","address":"154 Government Center Dr","city":"Mocksville","state":"NC","zip":"27028","lat":35.9563,"lng":-80.5296,"phone":"3367536750","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-033458","name":"Ocracoke Health Center – Pharmacy","address":"309 Back Rd","city":"Ocracoke","state":"NC","zip":"27960","lat":35.1129,"lng":-75.9787,"phone":"2529281511","website":"https://ocracokehealthcenter.org/","bookingUrl":null,"services":["pharmacy"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-033569","name":"High Country Community Health – Primedical","address":"240 Highway 105 Ext, Suite 100","city":"Boone","state":"NC","zip":"28607","lat":36.2144,"lng":-81.6693,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-033754","name":"Contentnea Health – Greene","address":"1106 Kingold Blvd","city":"Snow Hill","state":"NC","zip":"28580","lat":35.4415,"lng":-77.6605,"phone":"2527472921","website":"https://contentnea.org/","bookingUrl":"https://contentnea.org/contact-us/","services":["primary"],"orgServices":["dental","mental","women"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://contentnea.org","checked":"2026-12-27"},
+{"id":"bps-h80-033916","name":"Kintegra Health – Behavioral Health - Hickory","address":"858 2nd St NE","city":"Hickory","state":"NC","zip":"28601","lat":35.7445,"lng":-81.3347,"phone":"8586240550","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-033964","name":"CommWell Health – Newton Grove / Spivey's Corner - Medical","address":"1480 Maple Grove Church Rd","city":"Dunn","state":"NC","zip":"28334","lat":35.2412,"lng":-78.4514,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-034063","name":"Goshen Medical Center – Elizabethtown","address":"400 Mercer Mill Rd","city":"Elizabethtown","state":"NC","zip":"28337","lat":34.6206,"lng":-78.6055,"phone":"9108793216","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-034086","name":"Triad Adult and Pediatric Medicine – Family Medicine at Elm","address":"606 North Elm Street","city":"High Point","state":"NC","zip":"27262","lat":35.9632,"lng":-80.0122,"phone":"3368840224","website":"https://tapmedicine.com/","bookingUrl":"https://tapmedicine.com/new-patient-forms/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://tapmedicine.com/services/","checked":"2026-12-27"},
+{"id":"bps-h80-034212","name":"Compassion Health Care – North Village Pharmacy","address":"1493 Main St","city":"Yanceyville","state":"NC","zip":"27379","lat":36.4161,"lng":-79.3539,"phone":"3366944104","website":"https://compassionhealthcare.org/","bookingUrl":null,"services":["pharmacy"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-034291","name":"Western NC Community Health Services – Hominy Valley Health Center","address":"1914 Smokey Park Hwy","city":"Candler","state":"NC","zip":"28715","lat":35.544,"lng":-82.7073,"phone":"8282850622","website":"https://www.wncchs.org/","bookingUrl":"https://www.wncchs.org/appointment","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.wncchs.org/locations","checked":"2026-12-27"},
+{"id":"bps-h80-034317","name":"Kintegra Health – Family Medicine - Fallston","address":"5009 Fallston Rd","city":"Lawndale","state":"NC","zip":"28090","lat":35.4335,"lng":-81.5021,"phone":"7045388532","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-034321","name":"High Country Community Health – Burke Dental","address":"500 E Parker Rd","city":"Morganton","state":"NC","zip":"28655","lat":35.7294,"lng":-81.6539,"phone":"8286089062","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-034340","name":"Kintegra Health – Family Medicine - Kings Mountain West","address":"812 W King St","city":"Kings Mountain","state":"NC","zip":"28086","lat":35.2404,"lng":-81.3596,"phone":"7047395456","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-034772","name":"Appalachian Mountain Health – Sylva","address":"154 Medical Park Loop","city":"Sylva","state":"NC","zip":"28779","lat":35.3878,"lng":-83.2017,"phone":"8283070900","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-034790","name":"Charlotte Community Health Clinic – Express Care","address":"3622 Central Ave","city":"Charlotte","state":"NC","zip":"28205","lat":35.2156,"lng":-80.7835,"phone":"7043166561","website":"https://charlottecommunityhealth.org/","bookingUrl":"https://charlottecommunityhealth.org/en/for-patients/become-a-patient/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/","checked":"2026-12-27"},
+{"id":"bps-h80-034793","name":"Charlotte Community Health Clinic – Ophelia Garmon-Brown Medical Clinic","address":"3400 Shamrock Dr","city":"Charlotte","state":"NC","zip":"28215","lat":35.2329,"lng":-80.7699,"phone":"7043166561","website":"https://charlottecommunityhealth.org/","bookingUrl":"https://charlottecommunityhealth.org/en/for-patients/become-a-patient/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/","checked":"2026-12-27"},
+{"id":"bps-h80-034794","name":"Charlotte Community Health Clinic – Dave Cathcart Pediatric Clinic","address":"769 N Wendover Rd","city":"Charlotte","state":"NC","zip":"28211","lat":35.1903,"lng":-80.799,"phone":"7043166561","website":"https://charlottecommunityhealth.org/","bookingUrl":"https://charlottecommunityhealth.org/en/for-patients/become-a-patient/","services":["children"],"orgServices":[],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/","checked":"2026-12-27"},
+{"id":"bps-h80-034814","name":"Lincoln Community Health Center – Lakewood","address":"2020 Chapel Hill Rd, Suite 28","city":"Durham","state":"NC","zip":"27707","lat":35.9892,"lng":-78.9279,"phone":"9198134471","website":"https://lincolnchc.org/","bookingUrl":"https://lincolnchc.org/patient-information/","services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://lincolnchc.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-034901","name":"Blue Ridge Health – Meridian Bonnie Lane","address":"44 Bonnie Ln","city":"Sylva","state":"NC","zip":"28779","lat":35.3506,"lng":-83.2075,"phone":"8286313973","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-034902","name":"Goshen Medical Center – Albemarle","address":"1000 N 5th St","city":"Albemarle","state":"NC","zip":"28001","lat":35.3645,"lng":-80.1923,"phone":"9805812448","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-035150","name":"Agape Health Services – Plymouth","address":"115 Adams St","city":"Plymouth","state":"NC","zip":"27962","lat":35.8671,"lng":-76.7497,"phone":"2529400602","website":"https://www.agapechc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.agapechc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-035327","name":"Mountain Community Health Partnership – Burnsville Health Center","address":"71 Blue Ridge Ln","city":"Burnsville","state":"NC","zip":"28714","lat":35.9118,"lng":-82.2911,"phone":"8286828588","website":"https://mchp.care/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-035496","name":"Goshen Medical Center – Sanford","address":"2807 S Horner Blvd","city":"Sanford","state":"NC","zip":"27332","lat":35.4556,"lng":-79.139,"phone":"9102671942","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-035562","name":"Triad Adult and Pediatric Medicine – Family Medicine at Northwood","address":"300 W Northwood St","city":"Greensboro","state":"NC","zip":"27401","lat":36.0903,"lng":-79.7915,"phone":"3363559696","website":"https://tapmedicine.com/","bookingUrl":"https://tapmedicine.com/new-patient-forms/","services":["primary"],"orgServices":["children","dental","mental"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://tapmedicine.com/services/","checked":"2026-12-27"},
+{"id":"bps-h80-035908","name":"C. W. Williams Community Health Center – Old Pineville Rd","address":"5800 Old Pineville Rd","city":"Charlotte","state":"NC","zip":"28217","lat":35.161,"lng":-80.879,"phone":"7043937720","website":"https://cwwilliams.org/","bookingUrl":"https://cwwilliams.org/book-appointment/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://cwwilliams.org/patient-info/payments-insurance/","checked":"2026-12-27"},
+{"id":"bps-h80-036119","name":"Kintegra Health – Family Dentistry - Randolph HD","address":"2222 S Fayetteville St","city":"Asheboro","state":"NC","zip":"27205","lat":35.6757,"lng":-79.8236,"phone":"3363186200","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036157","name":"Goshen Medical Center – Morehead City","address":"202 Penny Ln","city":"Morehead City","state":"NC","zip":"28557","lat":34.7273,"lng":-76.7562,"phone":"2525153633","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-036220","name":"Goshen Medical Center – Duplin","address":"214 Duplin St","city":"Kenansville","state":"NC","zip":"28349","lat":34.964,"lng":-77.962,"phone":"9102961811","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-036342","name":"CommWell Health – Newton Grove/Spivey's Corner - Behavioral Health","address":"1508 Maple Grove Church Rd, Unit B","city":"Dunn","state":"NC","zip":"28334","lat":35.2423,"lng":-78.4516,"phone":"8778355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-036371","name":"Western NC Community Health Services – McDowell County Health Center","address":"136 Creekview Ct","city":"Marion","state":"NC","zip":"28752","lat":35.6648,"lng":-82.0256,"phone":"8282850622","website":"https://www.wncchs.org/","bookingUrl":"https://www.wncchs.org/appointment","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.wncchs.org/locations","checked":"2026-12-27"},
+{"id":"bps-h80-036450","name":"Goshen Medical Center – Star","address":"103 Cotton Creek Rd","city":"Star","state":"NC","zip":"27356","lat":35.3949,"lng":-79.7845,"phone":"9102264970","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-036474","name":"Kinston Health – Pharmacy","address":"324 N Queen St, Unit A","city":"Kinston","state":"NC","zip":"28501","lat":35.2633,"lng":-77.5816,"phone":"2525490847","website":"https://www.kinstonhealth.org/","bookingUrl":null,"services":["pharmacy"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-036589","name":"Kintegra Health – Family Medicine - Asheboro","address":"1831 N Fayetteville St","city":"Asheboro","state":"NC","zip":"27203","lat":35.7487,"lng":-79.8065,"phone":"3366721300","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036590","name":"Kintegra Health – Family Dentistry - Asheboro","address":"308 Brewer St","city":"Asheboro","state":"NC","zip":"27203","lat":35.7119,"lng":-79.8074,"phone":"3366107000","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036591","name":"Kintegra Health – Family Medicine - Asheboro White Oak","address":"425 White Oak St","city":"Asheboro","state":"NC","zip":"27203","lat":35.7127,"lng":-79.8148,"phone":"3366721300","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036598","name":"Kintegra Health – Family Medicine - Shelby Marketplace","address":"1760 E Dixon Blvd","city":"Shelby","state":"NC","zip":"28152","lat":35.2702,"lng":-81.4992,"phone":"7044809344","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036599","name":"Kintegra Health – Family Medicine - Shelby - Dixon Blvd","address":"1758 E Dixon Blvd","city":"Shelby","state":"NC","zip":"28152","lat":35.2702,"lng":-81.4994,"phone":"7044080685","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036708","name":"CommWell Health – Discount Pharmacy","address":"3261 Easy St","city":"Dunn","state":"NC","zip":"28334","lat":35.2425,"lng":-78.4514,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["pharmacy"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-036714","name":"Appalachian Mountain Health – Asheville","address":"77 McDowell St","city":"Asheville","state":"NC","zip":"28801","lat":35.5812,"lng":-82.5544,"phone":"8282574745","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-036731","name":"Kintegra Health – Behavioral Health - Riverwood","address":"3050 Riverwood Pkwy, Suite B","city":"Gastonia","state":"NC","zip":"28056","lat":35.2156,"lng":-81.1701,"phone":"7048749005","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-036736","name":"Compassion Health Care – James Austin Health Center","address":"250 W Kings Hwy","city":"Eden","state":"NC","zip":"27288","lat":36.4914,"lng":-79.7463,"phone":"3368642795","website":"https://compassionhealthcare.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-036936","name":"Ocracoke Health Center – Manteo Community Health Center","address":"402 Budleigh St","city":"Manteo","state":"NC","zip":"27954","lat":35.9086,"lng":-75.6735,"phone":"2523003005","website":"https://ocracokehealthcenter.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-037201","name":"Anson Regional Medical Services – Union","address":"1328 Patterson St","city":"Monroe","state":"NC","zip":"28112","lat":34.9688,"lng":-80.5256,"phone":"7046946700","website":"https://www.arms-chc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.arms-chc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-037252","name":"Goshen Medical Center – Jacksonville","address":"158 Memorial Ct","city":"Jacksonville","state":"NC","zip":"28546","lat":34.7659,"lng":-77.3857,"phone":"9103535111","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-037661","name":"Appalachian Mountain Health – Murphy","address":"4226 East United States Highway 64 Alternate","city":"Murphy","state":"NC","zip":"28906","lat":35.0711,"lng":-83.9649,"phone":"8779307732","website":"https://www.appalachianmountainhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.appalachianmountainhealth.org/","checked":"2026-12-27"},
+{"id":"bps-h80-037663","name":"Cabarrus Rowan Community Health Centers – Sugar Creek Health Center","address":"721 W Sugar Creek Rd","city":"Charlotte","state":"NC","zip":"28213","lat":35.2693,"lng":-80.795,"phone":"7047922242","website":"https://www.crchc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-037736","name":"Robeson Health Care Corporation – South Robeson Medical Center","address":"210 S Walnut St","city":"Fairmont","state":"NC","zip":"28340","lat":34.4958,"lng":-79.1129,"phone":"9106286711","website":"https://rhcchealth.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://rhcchealth.org","checked":"2026-12-27"},
+{"id":"bps-h80-037805","name":"Mountain Community Health Partnership – Spruce Pine Health Center","address":"11728 S 226 Hwy","city":"Spruce Pine","state":"NC","zip":"28777","lat":35.8961,"lng":-82.0684,"phone":"8287667778","website":"https://mchp.care/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-038086","name":"High Country Community Health – Surry County","address":"110 Dutchman Ct","city":"Elkin","state":"NC","zip":"28621","lat":36.2758,"lng":-80.844,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-038251","name":"CommWell Health – Four Oaks","address":"725 Boyette Rd","city":"Four Oaks","state":"NC","zip":"27524","lat":35.4447,"lng":-78.4177,"phone":"8779355255","website":"https://commwellhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-038376","name":"Kintegra Health – Family Medicine and Dentistry - Bessemer City","address":"308 E Virginia Ave","city":"Bessemer City","state":"NC","zip":"28016","lat":35.2835,"lng":-81.2791,"phone":"7046293465","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary","dental"],"orgServices":["children","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-038423","name":"Blue Ridge Health – Brevard, 29 W French Broad St, Suite 210","address":"29 W French Broad St, Suite 210","city":"Brevard","state":"NC","zip":"28712","lat":35.2367,"lng":-82.7326,"phone":"8288835550","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-038664","name":"Agape Health Services – Aurora","address":"151 3rd St","city":"Aurora","state":"NC","zip":"27806","lat":35.3015,"lng":-76.7864,"phone":"2526447000","website":"https://www.agapechc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.agapechc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-038698","name":"Kintegra Health – Behavioral Health - Statesville","address":"1450 Fern Creek Dr","city":"Statesville","state":"NC","zip":"28625","lat":35.8029,"lng":-80.8583,"phone":"7048723782","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-038734","name":"Kintegra Health – Atrium Women's Center - Waxhaw","address":"2700 Providence Rd S","city":"Waxhaw","state":"NC","zip":"28173","lat":34.9621,"lng":-80.7619,"phone":"7042892553","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["women"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-038735","name":"Kintegra Health – Atrium Women's Center - Albemarle","address":"105 Yadkin St, Suite 102","city":"Albemarle","state":"NC","zip":"28001","lat":35.363,"lng":-80.1963,"phone":"9803235330","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["women"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-038736","name":"Kintegra Health – Atrium Women's Center - Monroe","address":"1550 Faulk St, Suite 2100","city":"Monroe","state":"NC","zip":"28112","lat":34.9748,"lng":-80.5214,"phone":"7042892553","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["women"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-038817","name":"Amplify Health – Louisburg","address":"205 Sandalwood Ave","city":"Louisburg","state":"NC","zip":"27549","lat":36.0968,"lng":-78.2941,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","mental","pharmacy"],"orgServices":["children","dental","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-038897","name":"Amplify Health – Wake Forest","address":"110 Capcom Ave, Suite 103","city":"Wake Forest","state":"NC","zip":"27587","lat":35.9499,"lng":-78.5291,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","children","mental"],"orgServices":["dental","pharmacy","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-039007","name":"Goshen Medical Center – Bridgeton","address":"530 NC 55 Hwy E","city":"New Bern","state":"NC","zip":"28560","lat":35.1203,"lng":-77.0054,"phone":"2527729995","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-039014","name":"Amplify Health – Starlight Pediatrics and Women's Health","address":"500 Holly Springs Road","city":"Holly Springs","state":"NC","zip":"27540","lat":35.6547,"lng":-78.8277,"phone":"9197625113","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["children","women"],"orgServices":[],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-039710","name":"Piedmont Health – Chapel Hill Community Health Center, 105 Conner Dr, #2100 Bldg 1","address":"105 Conner Dr, #2100 Bldg 1","city":"Chapel Hill","state":"NC","zip":"27514","lat":35.9304,"lng":-79.0305,"phone":"9199517600","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-039720","name":"Amplify Health – Axcess Urgent Care","address":"3509 Capital Blvd","city":"Raleigh","state":"NC","zip":"27604","lat":35.8278,"lng":-78.5858,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","dental","pharmacy"],"orgServices":["children","mental","women"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-039743","name":"Piedmont Health – Sanford Community Health Center","address":"1301 Central Dr","city":"Sanford","state":"NC","zip":"27330","lat":35.4664,"lng":-79.1853,"phone":"9195424991","website":"https://piedmonthealth.org/","bookingUrl":"https://piedmontportal.myezyaccess.com/ezbooking/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{},"insurance":["uninsured"],"federallyFunded":true,"source":"https://piedmonthealth.org/medical-services/","checked":"2026-12-27"},
+{"id":"bps-h80-039841","name":"Goshen Medical Center – Rockingham","address":"811 E US Highway 74","city":"Rockingham","state":"NC","zip":"28379","lat":34.9134,"lng":-79.729,"phone":"9107193666","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-040148","name":"Agape Health Services – Carolina Avenue","address":"1201 Carolina Ave","city":"Washington","state":"NC","zip":"27889","lat":35.5573,"lng":-77.0594,"phone":"2526447000","website":"https://www.agapechc.org/","bookingUrl":null,"services":["primary"],"orgServices":["dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.agapechc.org/","checked":"2026-12-27"},
+{"id":"bps-h80-040176","name":"Kintegra Health – Pediatrics Behavioral Health Family Dentistry","address":"445 Earl Rd","city":"Shelby","state":"NC","zip":"28150","lat":35.278,"lng":-81.5326,"phone":"7044828282","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["children","dental","mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-040238","name":"Amplify Health – Neighborhood Clinic","address":"9764 Holly Springs Rd","city":"Apex","state":"NC","zip":"27539","lat":35.6685,"lng":-78.7984,"phone":"9198333111","website":"https://amplifyhealth.org/","bookingUrl":"https://amplifyhealth.org/patients/","services":["primary","women"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://amplifyhealth.org/patients/","checked":"2026-12-27"},
+{"id":"bps-h80-040326","name":"Gateway Community Health Centers – Elizabeth City Site","address":"1134 N Road St","city":"Elizabeth City","state":"NC","zip":"27909","lat":36.3209,"lng":-76.2178,"phone":"2523331047","website":"https://www.gatewaycommunityhealthcentersinc.com/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-040343","name":"Kintegra Health – Family Medicine - X-Ray Drive","address":"1021 X Ray Dr","city":"Gastonia","state":"NC","zip":"28054","lat":35.2756,"lng":-81.138,"phone":"7048672341","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-040379","name":"Roanoke Chowan Community Health Center – Aulander Dental and Primary Care","address":"312 S Pine Dr","city":"Aulander","state":"NC","zip":"27805","lat":36.2322,"lng":-77.1022,"phone":"2522090237","website":"https://www.rcchc.org/","bookingUrl":"https://mychart.ochin.org/mychart/","services":["primary","dental"],"orgServices":["children","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.rcchc.org","checked":"2026-12-27"},
+{"id":"bps-h80-040462","name":"Goshen Medical Center – New Bern, 4301 Dr M L King Jr Blvd","address":"4301 Dr M L King Jr Blvd","city":"New Bern","state":"NC","zip":"28562","lat":35.0942,"lng":-77.129,"phone":"2527729995","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-040484","name":"Kintegra Health – Iredell Psychiatry","address":"515 Brookdale Drive","city":"Statesville","state":"NC","zip":"28677","lat":35.7981,"lng":-80.8768,"phone":"7043803620","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-040500","name":"High Country Community Health – Surry Medical Ministries","address":"951 Rockford St","city":"Mount Airy","state":"NC","zip":"27030","lat":36.4867,"lng":-80.611,"phone":"8282623886","website":"https://highcountrycommunityhealth.com/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://highcountrycommunityhealth.com/","checked":"2026-12-27"},
+{"id":"bps-h80-041008","name":"Kintegra Health – Iredell Pediatrics","address":"728 Hartness Rd","city":"Statesville","state":"NC","zip":"28677","lat":35.7985,"lng":-80.881,"phone":"7043806420","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["children"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-041107","name":"Goshen Medical Center – Wilmington","address":"1444 S 17th St","city":"Wilmington","state":"NC","zip":"28401","lat":34.2185,"lng":-77.9258,"phone":"9107934311","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-041350","name":"Kintegra Health – Family Medicine - Collettsville","address":"4330 Collettsville Rd","city":"Collettsville","state":"NC","zip":"28611","lat":35.9267,"lng":-81.6757,"phone":"8287542409","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-041361","name":"Kintegra Health – Family Medicine-Happy Valley","address":"1345 NC Highway 268","city":"Lenoir","state":"NC","zip":"28645","lat":35.9892,"lng":-81.5533,"phone":"8287546850","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["primary"],"orgServices":["children","dental","mental","pharmacy","vision"],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-041392","name":"MedNorth Health Center – Wilmington","address":"917 N 4th St","city":"Wilmington","state":"NC","zip":"28401","lat":34.2235,"lng":-77.9431,"phone":"9103430270","website":"https://mednorth.org/","bookingUrl":null,"services":["primary","children","women","dental","mental","pharmacy"],"orgServices":[],"languages":{"es":"written"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://mednorth.org/payment-options/","checked":"2026-12-27"},
+{"id":"bps-h80-041442","name":"Goshen Medical Center – Carolina Beach, 1328 Lake Park Blvd N","address":"1328 Lake Park Blvd N","city":"Carolina Beach","state":"NC","zip":"28428","lat":34.0504,"lng":-77.8988,"phone":"9103998666","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-041456","name":"Blue Ridge Health – Balsam","address":"510 Balsam Rd","city":"Hendersonville","state":"NC","zip":"28792","lat":35.3058,"lng":-82.4533,"phone":"8286934431","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["primary"],"orgServices":["children","women","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-041594","name":"United Health Centers – Kernersville Road","address":"3051 Kernersville Rd","city":"Winston Salem","state":"NC","zip":"27107","lat":36.0774,"lng":-80.1781,"phone":"3369551379","website":"https://uhcenters.org/","bookingUrl":null,"services":["primary","dental","mental"],"orgServices":["pharmacy"],"languages":{},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://uhcenters.org/locations/","checked":"2026-12-27"},
+{"id":"bps-h80-041607","name":"Goshen Medical Center – Fayetteville","address":"911 Hay St","city":"Fayetteville","state":"NC","zip":"28305","lat":35.0559,"lng":-78.896,"phone":"9104866818","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-041658","name":"Blue Ridge Health – Brevard Pharmacy","address":"126 N Caldwell St","city":"Brevard","state":"NC","zip":"28712","lat":35.2355,"lng":-82.7338,"phone":"8283515020","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["pharmacy"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-h80-041672","name":"Western NC Community Health Services – Dental on Livingston","address":"155 Livingston St","city":"Asheville","state":"NC","zip":"28801","lat":35.578,"lng":-82.5589,"phone":"8282850622","website":"https://www.wncchs.org/","bookingUrl":"https://www.wncchs.org/appointment","services":["dental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.wncchs.org/locations","checked":"2026-12-27"},
+{"id":"bps-h80-041976","name":"Kintegra Health – Behavioral Health - Cox Rd.","address":"959 Cox Rd","city":"Gastonia","state":"NC","zip":"28054","lat":35.2758,"lng":-81.1359,"phone":"7048740174","website":"https://www.kintegra.org/","bookingUrl":"https://www.kintegra.org/appointments/","services":["mental"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://www.kintegra.org/patient-info-language-assistance/","checked":"2026-12-27"},
+{"id":"bps-h80-042329","name":"Amity Medical Group – Monroe Rd","address":"9835 Monroe Rd","city":"Charlotte","state":"NC","zip":"28270","lat":35.138,"lng":-80.738,"phone":"7043224065","website":"https://amitymed.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://amitymed.org","checked":"2026-12-27"},
+{"id":"bps-h80-042399","name":"Amity Medical Group – N Tryon Rd","address":"7945 N Tryon St STE 112","city":"Charlotte","state":"NC","zip":"28262","lat":35.2969,"lng":-80.7549,"phone":"7047641387","website":"https://amitymed.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://amitymed.org","checked":"2026-12-27"},
+{"id":"bps-h80-042517","name":"NeighborHealth Center – Susanne Berger Clinic","address":"2605 Blue Ridge Rd, Suite 225","city":"Raleigh","state":"NC","zip":"27607","lat":35.8166,"lng":-78.7057,"phone":"9842228000","website":"https://neighborhealthcenter.org/","bookingUrl":"https://neighborhealthcenter.org/new-patient/","services":["primary","children","women","mental","pharmacy"],"orgServices":[],"languages":{"*":"interpreter"},"insurance":["medicaid","medicare","private","uninsured"],"federallyFunded":true,"source":"https://neighborhealthcenter.org/","checked":"2026-12-27"},
+{"id":"bps-h80-042544","name":"Goshen Medical Center – Carolina Beach, 1328 Lake Park Blvd N, Suite 102","address":"1328 Lake Park Blvd N, Suite 102","city":"Carolina Beach","state":"NC","zip":"28428","lat":34.0504,"lng":-77.8988,"phone":"9103998666","website":"https://goshenmedical.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","dental","mental","pharmacy"],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://goshenmedical.org","checked":"2026-12-27"},
+{"id":"bps-h80-042592","name":"Granville Vance Public Health – Vance County","address":"115 Charles Rollins Rd","city":"Henderson","state":"NC","zip":"27536","lat":36.3294,"lng":-78.4496,"phone":"2524927915","website":"https://www.gvph.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-042728","name":"Compassion Health Care – Madison Community Health Center","address":"723 Ayersville Rd","city":"Madison","state":"NC","zip":"27025","lat":36.4004,"lng":-79.9741,"phone":"3366949331","website":"https://compassionhealthcare.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-043092","name":"Granville Vance Public Health – Carolina Fellows Family Dentistry","address":"115 Hilltop Village","city":"Oxford","state":"NC","zip":"27565","lat":36.3172,"lng":-78.5697,"phone":"9196938797","website":"https://www.gvph.org/","bookingUrl":null,"services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-043093","name":"Granville Vance Public Health – Granville County","address":"1032 College St","city":"Oxford","state":"NC","zip":"27565","lat":36.3267,"lng":-78.5924,"phone":"9196932141","website":"https://www.gvph.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-h80-043206","name":"Blue Ridge Health – Asheville Highway (behavioral health)","address":"2315 Asheville Hwy, Suite 40","city":"Hendersonville","state":"NC","zip":"28791","lat":35.3437,"lng":-82.4748,"phone":"8286924289","website":"https://www.brchs.com/","bookingUrl":"https://www.brchs.com/patients/new-patient/","services":["mental"],"orgServices":[],"languages":{"es":"written"},"insurance":["uninsured"],"federallyFunded":true,"source":"https://www.brchs.com/patients/pricing-payment/","checked":"2026-12-27"},
+{"id":"bps-lal-009754","name":"Hot Springs Health Program – Mars Hill Medical Center","address":"119 Mountain View Rd","city":"Mars Hill","state":"NC","zip":"28754","lat":35.828,"lng":-82.5465,"phone":"8286893507","website":"https://www.hotspringshealth-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-009755","name":"Hot Springs Health Program – Hot Springs Medical Center","address":"66 NW US 25 70 Hwy","city":"Hot Springs","state":"NC","zip":"28743","lat":35.8929,"lng":-82.8295,"phone":"8286223245","website":"https://www.hotspringshealth-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-009756","name":"Hot Springs Health Program – Mashburn Medical Center","address":"590 Medical Park Dr","city":"Marshall","state":"NC","zip":"28753","lat":35.806,"lng":-82.6521,"phone":"8286493500","website":"https://www.hotspringshealth-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-009757","name":"Hot Springs Health Program – Laurel Medical Center","address":"80 Guntertown Rd","city":"Marshall","state":"NC","zip":"28753","lat":35.9337,"lng":-82.7425,"phone":"8286562611","website":"https://www.hotspringshealth-nc.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-021687","name":"Black River Health Services – Black River Family Practice","address":"301 S Campbell St","city":"Burgaw","state":"NC","zip":"28425","lat":34.5496,"lng":-77.921,"phone":"9102595721","website":"https://www.blackriverhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-021689","name":"Black River Health Services – Maple Hill Medical Center","address":"4811 NC Hwy 50","city":"Maple Hill","state":"NC","zip":"28454","lat":34.6724,"lng":-77.7099,"phone":"9102596444","website":"https://www.blackriverhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-021691","name":"Black River Health Services – Black River Health Center","address":"109 W Church St","city":"Atkinson","state":"NC","zip":"28421","lat":34.5273,"lng":-78.171,"phone":"9102837783","website":"https://www.blackriverhealth.org/","bookingUrl":null,"services":["primary"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.ncchca.org/find-a-health-center/","checked":"2026-12-27"},
+{"id":"bps-lal-034891","name":"MAHEC – Obgyn Specialists","address":"119 Hendersonville Rd","city":"Asheville","state":"NC","zip":"28803","lat":35.5607,"lng":-82.5429,"phone":"8282574459","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["women"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034893","name":"MAHEC – Family Health Center at Givens","address":"600 Barrett Ln","city":"Asheville","state":"NC","zip":"28803","lat":35.5042,"lng":-82.511,"phone":"8282716946","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034895","name":"MAHEC – Health Center at Enka/Candler","address":"25 Westridge Market Pl","city":"Candler","state":"NC","zip":"28715","lat":35.5476,"lng":-82.6579,"phone":"8284180040","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034896","name":"MAHEC – Health Center at Cane Creek","address":"1542 Cane Creek Rd","city":"Fletcher","state":"NC","zip":"28732","lat":35.483,"lng":-82.4386,"phone":"8286288250","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034897","name":"MAHEC – Health Center at Deerfield","address":"29 Highbridge Crossing","city":"Asheville","state":"NC","zip":"28803","lat":35.5117,"lng":-82.5345,"phone":"8282741531","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034898","name":"MAHEC – Health Center at Newbridge","address":"218 Elkwood Ave, Suite 102","city":"Asheville","state":"NC","zip":"28804","lat":35.6366,"lng":-82.5757,"phone":"8282574747","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034899","name":"MAHEC – Center for Psychiatry and Mental Wellness","address":"125 Hendersonville Rd","city":"Asheville","state":"NC","zip":"28803","lat":35.5613,"lng":-82.544,"phone":"8283983601","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["mental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-034900","name":"MAHEC – Health Center at Biltmore","address":"123 Hendersonville Rd","city":"Asheville","state":"NC","zip":"28803","lat":35.5616,"lng":-82.5436,"phone":"8282574730","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary","dental"],"orgServices":["women","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-036353","name":"Amity Medical Group – Harris Blvd","address":"6010 E W T Harris Blvd","city":"Charlotte","state":"NC","zip":"28215","lat":35.2347,"lng":-80.7339,"phone":"7042084134","website":"https://amitymed.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://amitymed.org","checked":"2026-12-27"},
+{"id":"bps-lal-036355","name":"Amity Medical Group – Dallas","address":"824 Lower Dallas Hwy","city":"Dallas","state":"NC","zip":"28034","lat":35.3163,"lng":-81.1621,"phone":"7042084134","website":"https://amitymed.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://amitymed.org","checked":"2026-12-27"},
+{"id":"bps-lal-038106","name":"MAHEC – Women's Care at Brevard","address":"87 Medical Park Dr","city":"Brevard","state":"NC","zip":"28712","lat":35.2576,"lng":-82.7125,"phone":"8285473004","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["women"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-038107","name":"MAHEC – OB/GYN Specialists Franklin","address":"56 Medical Park Dr STE 300","city":"Franklin","state":"NC","zip":"28734","lat":35.1833,"lng":-83.378,"phone":"8286344565","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["women"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-038108","name":"MAHEC – Dental Health Center at Columbus","address":"130 Forest Glen Rd","city":"Columbus","state":"NC","zip":"28722","lat":35.2378,"lng":-82.2142,"phone":"8287220003","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["dental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-038214","name":"Amity Medical Group – Randolph Rd","address":"2300 Randolph Rd","city":"Charlotte","state":"NC","zip":"28207","lat":35.2055,"lng":-80.8199,"phone":"7046248477","website":"https://amitymed.org/","bookingUrl":null,"services":["primary"],"orgServices":["children","mental"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://amitymed.org","checked":"2026-12-27"},
+{"id":"bps-lal-039736","name":"MAHEC – Health Center at Cullowhee","address":"3971 Little Savannah Rd","city":"Cullowhee","state":"NC","zip":"28723","lat":35.3064,"lng":-83.2021,"phone":"8287713543","website":"https://mahec.net/","bookingUrl":"https://mahec.net/schedule","services":["primary"],"orgServices":["women","dental","mental","pharmacy"],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://mahec.net/","checked":"2026-12-27"},
+{"id":"bps-lal-041486","name":"B & D Integrated Health Services – Wake Forest","address":"620 Doctor Calvin Jones Hwy, Suite 100","city":"Wake Forest","state":"NC","zip":"27587","lat":35.9662,"lng":-78.5214,"phone":"9193282191","website":"https://www.bdintegratedhealth.com/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.bdintegratedhealth.com/","checked":"2026-12-27"},
+{"id":"bps-lal-041973","name":"B & D Integrated Health Services – Durham","address":"249 E NC Highway 54, #310","city":"Durham","state":"NC","zip":"27713","lat":35.9109,"lng":-78.9295,"phone":"9199073334","website":"https://www.bdintegratedhealth.com/","bookingUrl":null,"services":["mental"],"orgServices":[],"languages":{},"insurance":[],"federallyFunded":true,"source":"https://www.bdintegratedhealth.com/","checked":"2026-12-27"},
+{"id":"camino-charlotte","name":"Camino Health Center","address":"201 Stetson Dr","city":"Charlotte","state":"NC","zip":"28262","lat":35.318,"lng":-80.748,"phone":"7045965606","website":"https://camino.org/","bookingUrl":null,"services":["primary","dental","mental"],"orgServices":[],"languages":{"es":"staff"},"insurance":["uninsured"],"federallyFunded":false,"source":"https://enlacelatinonc.org/en/Camino-Salud-Medical-and-Dental-Services-Charlotte/","checked":"2026-12-27"}
 ]
