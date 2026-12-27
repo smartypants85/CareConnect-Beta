@@ -177,12 +177,12 @@ export default function AppRoot() {
           <AnyStack.Screen name="Welcome" component={WelcomeScreen} />
           <AnyStack.Screen name="SignUp" component={SignUpScreen} />
           <AnyStack.Screen name="AppTabs" component={AppTabs} />
-          <AnyStack.Screen name="ClinicMatch" component={ClinicMatchScreen} />
           <AnyStack.Screen
             name="Privacy"
             component={PrivacyScreen}
             options={{ headerShown: true, title: "", headerTintColor: themeFile.colors.white }}
           />
+          <AnyStack.Screen name="ClinicMatch" component={ClinicMatchScreen} />
         </AnyStack.Navigator>
       </NavigationContainer>
     </I18nextProvider>
