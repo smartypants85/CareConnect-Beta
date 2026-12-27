@@ -1,0 +1,30 @@
+[
+  {
+    "id": "camino-charlotte",
+    "name": "Camino Health Center",
+    "address": "201 Stetson Dr",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28262",
+    "lat": 35.318,
+    "lng": -80.748,
+    "phone": "7045965606",
+    "website": "https://camino.org/",
+    "bookingUrl": null,
+    "services": [
+      "primary",
+      "dental",
+      "mental"
+    ],
+    "orgServices": [],
+    "languages": {
+      "es": "staff"
+    },
+    "insurance": [
+      "uninsured"
+    ],
+    "federallyFunded": false,
+    "source": "https://enlacelatinonc.org/en/Camino-Salud-Medical-and-Dental-Services-Charlotte/",
+    "checked": "2026-12-27"
+  }
+]

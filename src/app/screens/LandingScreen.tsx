@@ -8,6 +8,8 @@ import { api, errorKey, ProviderResults } from "../../api/client";
 import { saveUser } from "../../api/session";
 import Directory from "../../components/Directory";
 import { showAlert } from "../../utils/alert";
+import { navigationRef } from "../navigation";
+import { MATCH_SEEN_KEY } from "./ClinicMatch";
 
 export default function LandingScreen() {
     const { t } = useTranslation();
@@ -37,6 +39,13 @@ export default function LandingScreen() {
             }
         };
         fetchUser();
+    }, []);
+
+    // Ask the four questions the first time someone reaches the home screen.
+    useEffect(() => {
+        AsyncStorage.getItem(MATCH_SEEN_KEY).then((seen) => {
+            if (!seen && navigationRef.isReady()) navigationRef.navigate("ClinicMatch");
+        });
     }, []);
 
     const handleUseCurrentLocation = async () => {
@@ -78,6 +87,10 @@ export default function LandingScreen() {
             <Text style={styles.subtitle}>
                 {t("landingIntro") || "Find healthcare providers who understand you. Enter any fields below to search."}
             </Text>
+
+            <TouchableOpacity style={styles.locationButton} onPress={() => navigationRef.navigate("ClinicMatch")}>
+                <Text style={styles.locationButtonText}>{t("matchStart")}</Text>
+            </TouchableOpacity>
 
             <TextInput
                 style={styles.input}

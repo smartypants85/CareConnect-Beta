@@ -23,6 +23,7 @@ import PrivacyScreen from "./screens/Privacy";
 import ResourcesScreen from "./screens/Resources";
 import AppointmentsScreen from "./screens/Appointments";
 import SettingsScreen from "./screens/Settings";
+import ClinicMatchScreen from "./screens/ClinicMatch";
 
 // Stack & Tab types
 type SettingsScreenProps = {
@@ -181,6 +182,7 @@ export default function AppRoot() {
             component={PrivacyScreen}
             options={{ headerShown: true, title: "", headerTintColor: themeFile.colors.white }}
           />
+          <AnyStack.Screen name="ClinicMatch" component={ClinicMatchScreen} />
         </AnyStack.Navigator>
       </NavigationContainer>
     </I18nextProvider>

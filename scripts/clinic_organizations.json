@@ -1,0 +1,930 @@
+{
+  "ADVANCE COMMUNITY HEALTH INC": {
+    "name": "Amplify Health",
+    "website": "https://amplifyhealth.org/",
+    "bookingUrl": "https://amplifyhealth.org/patients/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy",
+      "women"
+    ],
+    "source": "https://amplifyhealth.org/patients/",
+    "siteServices": {
+      "1011 Rock Quarry Rd": [
+        "primary",
+        "children",
+        "dental",
+        "mental",
+        "pharmacy",
+        "women"
+      ],
+      "212 S Salem St": [
+        "primary",
+        "mental",
+        "pharmacy"
+      ],
+      "205 Sandalwood Ave": [
+        "primary",
+        "mental",
+        "pharmacy"
+      ],
+      "130 N Judd Pkwy NE": [
+        "primary",
+        "mental"
+      ],
+      "110 Capcom Ave, Suite 103": [
+        "primary",
+        "children",
+        "mental"
+      ],
+      "3509 Capital Blvd": [
+        "primary",
+        "dental",
+        "pharmacy"
+      ],
+      "9764 Holly Springs Rd": [
+        "primary",
+        "women"
+      ],
+      "500 Holly Springs Road": [
+        "children",
+        "women"
+      ],
+      "173 High House Rd": [
+        "primary"
+      ]
+    },
+    "siteLanguages": {
+      "1011 Rock Quarry Rd": {
+        "es": "staff"
+      }
+    },
+    "siteNames": {
+      "1011 Rock Quarry Rd": "Southeast Raleigh",
+      "212 S Salem St": "Apex",
+      "173 High House Rd": "Cary",
+      "130 N Judd Pkwy NE": "Fuquay-Varina",
+      "205 Sandalwood Ave": "Louisburg",
+      "3509 Capital Blvd": "Axcess Urgent Care",
+      "110 Capcom Ave, Suite 103": "Wake Forest",
+      "9764 Holly Springs Rd": "Neighborhood Clinic",
+      "500 Holly Springs Road": "Starlight Pediatrics and Women's Health"
+    }
+  },
+  "NEIGHBORHEALTH CENTER, INC.": {
+    "name": "NeighborHealth Center",
+    "website": "https://neighborhealthcenter.org/",
+    "bookingUrl": "https://neighborhealthcenter.org/new-patient/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "*": "interpreter"
+    },
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://neighborhealthcenter.org/",
+    "siteServices": {
+      "2605 Blue Ridge Rd, Suite 225": [
+        "primary",
+        "children",
+        "women",
+        "mental",
+        "pharmacy"
+      ]
+    },
+    "aliases": [
+      "NeighborHealth Center"
+    ]
+  },
+  "LINCOLN COMMUNITY HEALTH CENTER INCORPORATED": {
+    "name": "Lincoln Community Health Center",
+    "website": "https://lincolnchc.org/",
+    "bookingUrl": "https://lincolnchc.org/patient-information/",
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://lincolnchc.org/locations/",
+    "aliases": [
+      "Lincoln Community Health Center"
+    ]
+  },
+  "PIEDMONT HEALTH SERVICES INC": {
+    "name": "Piedmont Health",
+    "website": "https://piedmonthealth.org/",
+    "bookingUrl": "https://piedmontportal.myezyaccess.com/ezbooking/",
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://piedmonthealth.org/medical-services/"
+  },
+  "CHARLOTTE COMMUNITY HEALTH CLINIC, INC.": {
+    "name": "Charlotte Community Health Clinic",
+    "website": "https://charlottecommunityhealth.org/",
+    "bookingUrl": "https://charlottecommunityhealth.org/en/for-patients/become-a-patient/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental"
+    ],
+    "source": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
+    "siteServices": {
+      "5301 Wilkinson Blvd": [
+        "primary",
+        "dental"
+      ],
+      "769 N Wendover Rd": [
+        "children"
+      ]
+    },
+    "aliases": [
+      "Charlotte Community Health Clinic"
+    ],
+    "siteNames": {
+      "8401 Medical Plaza Dr, Suite 300": "University"
+    }
+  },
+  "THE C.W. WILLIAMS COMMUNITY HEALTH CENTER, INC.": {
+    "name": "C. W. Williams Community Health Center",
+    "website": "https://cwwilliams.org/",
+    "bookingUrl": "https://cwwilliams.org/book-appointment/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://cwwilliams.org/patient-info/payments-insurance/",
+    "siteServices": {
+      "3333 Wilkinson Boulevard": [
+        "primary",
+        "children",
+        "women",
+        "dental",
+        "mental",
+        "pharmacy"
+      ]
+    },
+    "aliases": [
+      "The C.W. Williams Community Health Center",
+      "C.W. Williams Community Health Center"
+    ],
+    "siteNames": {
+      "3333 Wilkinson Boulevard": "Wilkinson Blvd",
+      "800 Clanton Road": "Clanton Road",
+      "5800 Old Pineville Rd": "Old Pineville Rd"
+    }
+  },
+  "GASTON FAMILY HEALTH SERVICES, INC.": {
+    "name": "Kintegra Health",
+    "website": "https://www.kintegra.org/",
+    "bookingUrl": "https://www.kintegra.org/appointments/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "*": "interpreter"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy",
+      "vision"
+    ],
+    "source": "https://www.kintegra.org/patient-info-language-assistance/",
+    "siteServices": {
+      "2721 X Ray Dr": [
+        "primary",
+        "children",
+        "mental"
+      ],
+      "3114 W Main St": [
+        "primary",
+        "mental"
+      ],
+      "137 Island Ford Rd": [
+        "primary",
+        "mental"
+      ],
+      "308 E Virginia Ave": [
+        "primary",
+        "dental"
+      ],
+      "445 Earl Rd": [
+        "children",
+        "dental",
+        "mental"
+      ]
+    },
+    "aliases": [
+      "Kintegra"
+    ]
+  },
+  "Western North Carolina Community Health Services, Inc": {
+    "name": "Western NC Community Health Services",
+    "website": "https://www.wncchs.org/",
+    "bookingUrl": "https://www.wncchs.org/appointment",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "*": "interpreter"
+    },
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.wncchs.org/locations",
+    "aliases": [
+      "WNCCHS"
+    ]
+  },
+  "Mountain Area Health Education Center, INC.": {
+    "name": "MAHEC",
+    "website": "https://mahec.net/",
+    "bookingUrl": "https://mahec.net/schedule",
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://mahec.net/",
+    "siteServices": {
+      "123 Hendersonville Rd": [
+        "primary",
+        "dental"
+      ]
+    },
+    "aliases": [
+      "MAHEC"
+    ]
+  },
+  "BLUE RIDGE COMMUNITY HEALTH SERVICES, INC.": {
+    "name": "Blue Ridge Health",
+    "website": "https://www.brchs.com/",
+    "bookingUrl": "https://www.brchs.com/patients/new-patient/",
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.brchs.com/patients/pricing-payment/",
+    "aliases": [
+      "Blue Ridge Health",
+      "BRH"
+    ],
+    "siteNames": {
+      "2315 Asheville Hwy, Suite 40": "Asheville Highway (behavioral health)",
+      "2579 Chimney Rock Rd": "Hendersonville"
+    }
+  },
+  "HIGH COUNTRY COMMUNITY HEALTH": {
+    "name": "High Country Community Health",
+    "website": "https://highcountrycommunityhealth.com/",
+    "bookingUrl": null,
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://highcountrycommunityhealth.com/",
+    "aliases": [
+      "High Country Community Health"
+    ],
+    "siteNames": {
+      "301 E Meeting St, Suite 101": "Morganton",
+      "560 Malcolm Blvd": "Eastern Burke"
+    }
+  },
+  "United Health Centers": {
+    "name": "United Health Centers",
+    "website": "https://uhcenters.org/",
+    "bookingUrl": null,
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://uhcenters.org/locations/",
+    "siteServices": {
+      "3051 Kernersville Rd": [
+        "primary",
+        "dental",
+        "mental"
+      ],
+      "2101 Peters Creek Pkwy": [
+        "primary",
+        "dental",
+        "mental",
+        "pharmacy"
+      ]
+    },
+    "aliases": [
+      "United Health Centers",
+      "United Heatlh Centers"
+    ]
+  },
+  "TRIAD ADULT & PEDIATRIC MEDICINE, INC.": {
+    "name": "Triad Adult and Pediatric Medicine",
+    "website": "https://tapmedicine.com/",
+    "bookingUrl": "https://tapmedicine.com/new-patient-forms/",
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "*": "interpreter"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental"
+    ],
+    "source": "https://tapmedicine.com/services/",
+    "aliases": [
+      "TAPM"
+    ]
+  },
+  "NEW HANOVER COMMUNITY HEALTH CENTER, INCORPORATED": {
+    "name": "MedNorth Health Center",
+    "website": "https://mednorth.org/",
+    "bookingUrl": null,
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://mednorth.org/payment-options/",
+    "siteServices": {
+      "917 N 4th St": [
+        "primary",
+        "children",
+        "women",
+        "dental",
+        "mental",
+        "pharmacy"
+      ]
+    },
+    "aliases": [
+      "MedNorth Health Center"
+    ]
+  },
+  "ROANOKE CHOWAN COMMUNITY HEALTH CENTERS, INC.": {
+    "name": "Roanoke Chowan Community Health Center",
+    "website": "https://www.rcchc.org/",
+    "bookingUrl": "https://mychart.ochin.org/mychart/",
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.rcchc.org",
+    "siteServices": {
+      "312 S Pine Dr": [
+        "primary",
+        "dental"
+      ]
+    }
+  },
+  "GOSHEN MEDICAL CENTER, INC": {
+    "name": "Goshen Medical Center",
+    "website": "https://goshenmedical.org/",
+    "bookingUrl": null,
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://goshenmedical.org",
+    "aliases": [
+      "Goshen Medical Center"
+    ],
+    "siteNames": {
+      "444 SW Center St": "Faison"
+    }
+  },
+  "ROBESON HEALTH CARE CORPORATION": {
+    "name": "Robeson Health Care Corporation",
+    "website": "https://rhcchealth.org/",
+    "bookingUrl": null,
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://rhcchealth.org"
+  },
+  "GREENE COUNTY HEALTH CARE, INCORPORATED": {
+    "name": "Contentnea Health",
+    "website": "https://contentnea.org/",
+    "bookingUrl": "https://contentnea.org/contact-us/",
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {
+      "es": "written"
+    },
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "women"
+    ],
+    "source": "https://contentnea.org",
+    "aliases": [
+      "Contentnea Health"
+    ],
+    "siteNames": {
+      "205 Martin L King Jr Pkwy": "KBR, Snow Hill"
+    }
+  },
+  "AMITY MEDICAL GROUP INC": {
+    "name": "Amity Medical Group",
+    "website": "https://amitymed.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "children",
+      "mental"
+    ],
+    "source": "https://amitymed.org",
+    "aliases": [
+      "AMG"
+    ]
+  },
+  "ANSON REGIONAL MEDICAL SERVICES INC": {
+    "name": "Anson Regional Medical Services",
+    "website": "https://www.arms-chc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "pharmacy"
+    ],
+    "source": "https://www.arms-chc.org/",
+    "aliases": [
+      "Anson Regional Medical Services",
+      "ARMS"
+    ]
+  },
+  "APPALACHIAN DISTRICT HEALTH DEPARTMENT": {
+    "name": "AppHealthCare",
+    "website": "https://www.apphealthcare.com/",
+    "bookingUrl": null,
+    "insurance": [
+      "medicaid",
+      "medicare",
+      "private",
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "women"
+    ],
+    "source": "https://www.apphealthcare.com",
+    "aliases": [
+      "AppHealthCare",
+      "Appalachian District Health Department",
+      "Appalachian District Health Center"
+    ]
+  },
+  "APPALACHIAN MOUNTAIN COMMUNITY HEALTH CENTERS": {
+    "name": "Appalachian Mountain Health",
+    "website": "https://www.appalachianmountainhealth.org/",
+    "bookingUrl": null,
+    "insurance": [
+      "uninsured"
+    ],
+    "languages": {},
+    "services": [
+      "primary",
+      "children",
+      "women",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.appalachianmountainhealth.org/",
+    "aliases": [
+      "Appalachian Mountain Health"
+    ]
+  },
+  "B & D INTEGRATED HEALTH SERVICES": {
+    "name": "B & D Integrated Health Services",
+    "website": "https://www.bdintegratedhealth.com/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "mental"
+    ],
+    "source": "https://www.bdintegratedhealth.com/",
+    "aliases": [
+      "BDIHS"
+    ],
+    "siteServices": {
+      "249 E NC Highway 54, #310": [
+        "mental"
+      ],
+      "620 Doctor Calvin Jones Hwy, Suite 100": [
+        "mental"
+      ]
+    }
+  },
+  "BERTIE COUNTY RURAL HEALTH ASSOCIATION": {
+    "name": "Bertie County Rural Health Association",
+    "website": "https://bcrha.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/"
+  },
+  "BLACK RIVER HEALTH SERVICES INC": {
+    "name": "Black River Health Services",
+    "website": "https://www.blackriverhealth.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/"
+  },
+  "CABARRUS COMMUNITY HEALTH CENTERS, INC.": {
+    "name": "Cabarrus Rowan Community Health Centers",
+    "website": "https://www.crchc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "CRCHC"
+    ]
+  },
+  "CAROLINA FAMILY HEALTH CENTERS, INC.": {
+    "name": "Carolina Family Health Centers",
+    "website": "https://www.cfhcnc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.cfhcnc.org/"
+  },
+  "Compassion Health Care, Inc.": {
+    "name": "Compassion Health Care",
+    "website": "https://compassionhealthcare.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "CFMC"
+    ]
+  },
+  "CRAVEN COUNTY GOVERNMENT": {
+    "name": "Craven County Community Health Center",
+    "website": "https://www.cravencountync.gov/153/Health",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental"
+    ],
+    "source": "https://www.cravencountync.gov/153/Health",
+    "aliases": [
+      "CCHD - Craven County Community Health Center",
+      "Craven County Community Health Center"
+    ]
+  },
+  "Gateway Community Health Centers, Inc.": {
+    "name": "Gateway Community Health Centers",
+    "website": "https://www.gatewaycommunityhealthcentersinc.com/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "Gateway Community Health Centers"
+    ]
+  },
+  "HOT SPRINGS HEALTH PROGRAM INC": {
+    "name": "Hot Springs Health Program",
+    "website": "https://www.hotspringshealth-nc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/"
+  },
+  "KINSTON COMMUNITY HEALTH CENTER, INC": {
+    "name": "Kinston Health",
+    "website": "https://www.kinstonhealth.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "Kinston Community Health Center"
+    ]
+  },
+  "METROPOLITAN COMMUNITY HEALTH SERVICES INC": {
+    "name": "Agape Health Services",
+    "website": "https://www.agapechc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.agapechc.org/",
+    "aliases": [
+      "Agape Health Services"
+    ],
+    "siteNames": {
+      "120 W Martin Luther King Jr Dr": "Washington, Martin Luther King Jr Dr"
+    }
+  },
+  "MOUNTAIN COMMUNITY HEALTH PARTNERSHIP, INCORPORATED": {
+    "name": "Mountain Community Health Partnership",
+    "website": "https://mchp.care/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "MCHP"
+    ]
+  },
+  "OCRACOKE HEALTH CENTER, INC.": {
+    "name": "Ocracoke Health Center",
+    "website": "https://ocracokehealthcenter.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "Ocracoke Health Center"
+    ]
+  },
+  "OPPORTUNITIES INDUSTRIALIZATION CENTER INC": {
+    "name": "OIC Family Medical Center",
+    "website": "https://www.oicone.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "OIC"
+    ]
+  },
+  "PERSON FAMILY MEDICAL CENTER, INCORPORATED": {
+    "name": "Person Family Medical Center",
+    "website": "https://www.personfamilymedical.com/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "dental",
+      "mental"
+    ],
+    "source": "https://www.personfamilymedical.com/",
+    "aliases": [
+      "Person Family Medical Center"
+    ],
+    "siteNames": {
+      "702 N Main St": "Roxboro"
+    }
+  },
+  "RURAL HEALTH GROUP, INC": {
+    "name": "Rural Health Group",
+    "website": "https://www.rhgnc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [
+      "primary",
+      "children",
+      "dental",
+      "mental",
+      "pharmacy"
+    ],
+    "source": "https://www.rhgnc.org/",
+    "aliases": [
+      "Rural Health Group"
+    ]
+  },
+  "STEDMAN WADE HEALTH SERVICES INC": {
+    "name": "Stedman-Wade Health Services",
+    "website": "https://www.swhs-nc.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "siteNames": {
+      "1235 Ramsey St": "Cumberland County Health Department"
+    }
+  },
+  "TRI COUNTY COMMUNITY HEALTH COUNCIL, INC": {
+    "name": "CommWell Health",
+    "website": "https://commwellhealth.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "CommWell Health",
+      "Comm Well Health"
+    ]
+  },
+  "WILKES COUNTY": {
+    "name": "Wilkes Community Health Center",
+    "website": "https://www.wilkeshealth.com/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "siteNames": {
+      "306 College Street": "Wilkesboro"
+    }
+  },
+  "GRANVILLE-VANCE DISTRICT HEALTH DEPARTMENT": {
+    "name": "Granville Vance Public Health",
+    "website": "https://www.gvph.org/",
+    "bookingUrl": null,
+    "insurance": [],
+    "languages": {},
+    "services": [],
+    "source": "https://www.ncchca.org/find-a-health-center/",
+    "aliases": [
+      "Granville Vance District Health Department"
+    ],
+    "siteNames": {
+      "115 Hilltop Village": "Carolina Fellows Family Dentistry",
+      "115 Charles Rollins Rd": "Vance County",
+      "1032 College St": "Granville County"
+    }
+  }
+}
