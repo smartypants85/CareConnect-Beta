@@ -23,6 +23,7 @@ import PrivacyScreen from "./screens/Privacy";
 import ResourcesScreen from "./screens/Resources";
 import AppointmentsScreen from "./screens/Appointments";
 import SettingsScreen from "./screens/Settings";
+import ClinicMatchScreen from "./screens/ClinicMatch";
 
 // Stack & Tab types
 type SettingsScreenProps = {
@@ -176,6 +177,7 @@ export default function AppRoot() {
           <AnyStack.Screen name="Welcome" component={WelcomeScreen} />
           <AnyStack.Screen name="SignUp" component={SignUpScreen} />
           <AnyStack.Screen name="AppTabs" component={AppTabs} />
+          <AnyStack.Screen name="ClinicMatch" component={ClinicMatchScreen} />
           <AnyStack.Screen
             name="Privacy"
             component={PrivacyScreen}

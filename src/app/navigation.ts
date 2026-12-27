@@ -5,6 +5,7 @@ export type RootStackParamList = {
   SignUp: undefined;
   AppTabs: undefined;
   Privacy: undefined;
+  ClinicMatch: undefined;
 };
 
 export const navigationRef = createNavigationContainerRef<RootStackParamList>();
